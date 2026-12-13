@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoadLight: Controllable 24-Channel Vehicle Lighting for Counterfactual Evaluation of Autonomous Driving VLAs</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── HERO ────────────────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-body">
+      <h1 class="title-highlight">RoadLight:</h1>
+      <h1 class="subtitle-title">
+        Controllable 24-Channel Vehicle Lighting for Counterfactual Evaluation of Autonomous Driving VLAs
+      </h1>
+
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://jungyoon-lee.github.io/" target="_blank" rel="noopener">Jungyoon Lee</a></span>,&nbsp;&nbsp;
+        <span class="author-block">Seong-heum Kim</span>
+      </div>
+      <div class="publication-affiliation">Soongsil University</div>
+
+      <div class="publication-links">
+        <button type="button" class="button" data-coming="arXiv paper is coming soon.">
+          <span class="icon"><i class="ai ai-arxiv"></i></span>
+          <span>arXiv</span><span class="soon-sub">(Coming Soon)</span>
+        </button>
+        <button type="button" class="button" data-coming="Code repository is coming soon.">
+          <span class="icon"><i class="fab fa-github"></i></span>
+          <span>Code</span><span class="soon-sub">(Coming Soon)</span>
+        </button>
+        <button type="button" class="button" data-coming="Dataset is coming soon.">
+          <span class="icon"><i class="fas fa-database"></i></span>
+          <span>Dataset</span><span class="soon-sub">(Coming Soon)</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CARD 1: ALPAMAYO2 COUNTERFACTUAL PROOF (1080p + LIVE BEV) ──────── -->
+  <section class="section">
+    <div class="container">
+      <div class="paper-container">
+        <h2 class="section-title-header">Flipping Only Exterior Lights Exposes Causal Failures in Alpamayo2</h2>
+
+        <div class="mode-switch-center" id="alpSceneTabs"></div>
+
+        <div class="alp-grid">
+          <div class="alp-left-col">
+            <div class="alp-stage">
+              <img id="alpMainImg" alt="Full-HD driving scene" />
+              <div class="float-switch">
+                <button type="button" class="float-btn" id="alpBtnOrig">Original</button>
+                <button type="button" class="float-btn active-red" id="alpBtnCf">RoadLight</button>
+                <button type="button" class="float-btn" id="alpBtnClip">&#9654; Animate</button>
+                <button type="button" class="float-btn" id="alpBtnAway" style="display:none;">Left Blinker</button>
+              </div>
+              <div class="img-badge" id="alpImgBadge">RoadLight (Brake Lights ON)</div>
+            </div>
+
+            <div class="alp-zoom-row">
+              <div class="alp-zoom-tile" id="alpZoomOrigBox">
+                <img id="alpZoomOrigImg" alt="Original taillight zoom" />
+                <span id="alpZoomOrigLbl">Original (Close-Up)</span>
+              </div>
+              <div class="alp-zoom-tile active-cf" id="alpZoomCfBox">
+                <img id="alpZoomCfImg" alt="RoadLight counterfactual taillight zoom" />
+                <span id="alpZoomCfLbl" style="background:rgba(234,51,35,0.88);">RoadLight Edit (Close-Up)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="alp-bev-card">
+            <div class="delta-banner surge" id="alpDeltaBanner">+13.2 m Dangerous Surge</div>
+
+            <div class="bev-svg-wrap">
+              <svg id="alpBevSvg" viewBox="0 0 280 230" aria-label="6.4-second BEV trajectory comparison"></svg>
+            </div>
+
+            <div class="bev-legend">
+              <span><span class="dot-leg" style="background:#2563eb;"></span>Original (<span id="legOrigX">31.5 m</span>)</span>
+              <span><span class="dot-leg" style="background:#EA3323;"></span>RoadLight (<span id="legCfX">44.7 m</span>)</span>
+            </div>
+
+            <div class="alp-chips">
+              <div class="alp-chip-row"><span>Speed &amp; Motion</span><strong>100% Identical</strong></div>
+              <div class="alp-chip-row"><span>Alpamayo2 VQA</span><strong id="alpVqaVal">No brake light detected</strong></div>
+              <div class="alp-chip-row"><span>CoC Light Mention</span><strong style="color:#dc2626;">0.0% (0 / 752)</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="caption" id="alpCaption"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CARD 2: LIVE BLINKING & INDEPENDENT LEFT/RIGHT CLIPS ────────────── -->
+  <section class="section">
+    <div class="container">
+      <div class="paper-container">
+        <h2 class="section-title-header">Independent Left &harr; Right Turn Signals &amp; Live Lighting Clips</h2>
+        <div class="live-clips-grid" id="liveClipsGrid"></div>
+        <p class="caption">
+          <strong>30&nbsp;fps physical linear-radiance light control (zero cross-side bleed).</strong>
+          Top row: 6.3&nbsp;s same-car <strong>Left &harr; Right</strong> turn-signal cycles (3 blinks per side, including side-mirror repeaters); bottom row: real-road rear, pure standalone, rainy front turn signals, and smooth brake actuation.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CARD 3: OVERVIEW & METHOD PIPELINE (VECTOR SVG + ABSTRACT) ─────── -->
+  <section class="section">
+    <div class="container">
+      <div class="paper-container">
+        <h2 class="section-title-header">Overview &amp; Method</h2>
+
+        <div class="method-svg-wrap">
+          <svg class="method-svg" viewBox="0 0 1060 282" role="img" aria-label="RoadLight end-to-end 24-channel vehicle lighting control and VLA counterfactual evaluation pipeline">
+            <defs>
+              <marker id="rlArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b" />
+              </marker>
+              <marker id="rlArrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#EA3323" />
+              </marker>
+              <filter id="rlGlowRed" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="3.2" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+              <filter id="rlGlowAmber" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="2.6" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- Stage 1: Input Frame -->
+            <g>
+              <rect x="12" y="24" width="170" height="202" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4" />
+              <rect x="52" y="36" width="90" height="20" rx="10" fill="#e2e8f0" />
+              <text x="97" y="50" text-anchor="middle" font-family="Poppins, sans-serif" font-size="9.5" font-weight="700" fill="#475569">1. INPUT</text>
+              <text x="97" y="75" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Real-Road Clip</text>
+
+              <!-- Stylized unlit car rear -->
+              <rect x="30" y="88" width="134" height="76" rx="8" fill="#1e293b" />
+              <!-- road lines -->
+              <line x1="38" y1="158" x2="156" y2="158" stroke="#334155" stroke-width="1.2" />
+              <!-- car cabin & body -->
+              <path d="M62 114 L70 100 L124 100 L132 114 Z" fill="#334155" stroke="#64748b" stroke-width="1" />
+              <rect x="52" y="114" width="90" height="32" rx="6" fill="#475569" stroke="#94a3b8" stroke-width="1" />
+              <!-- wheels -->
+              <rect x="58" y="146" width="14" height="9" rx="2" fill="#0f172a" />
+              <rect x="122" y="146" width="14" height="9" rx="2" fill="#0f172a" />
+              <!-- unlit lenses -->
+              <rect x="86" y="102" width="22" height="3.5" rx="1.5" fill="#475569" />
+              <rect x="57" y="121" width="17" height="8" rx="2" fill="#64748b" />
+              <rect x="120" y="121" width="17" height="8" rx="2" fill="#64748b" />
+              <rect x="85" y="131" width="24" height="8" rx="1.5" fill="#cbd5e1" opacity="0.65" />
+
+              <text x="97" y="185" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#334155">Unmodified Driving Scene</text>
+              <text x="97" y="201" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748b">Day, Dusk &amp; Night Cameras</text>
+            </g>
+
+            <!-- Arrow 1 -> 2 -->
+            <line x1="184" y1="125" x2="207" y2="125" stroke="#64748b" stroke-width="2" marker-end="url(#rlArrow)" />
+
+            <!-- Stage 2: 24-Ch Optical Blueprint -->
+            <g>
+              <rect x="210" y="24" width="206" height="202" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4" />
+              <rect x="235" y="36" width="156" height="20" rx="10" fill="#e2e8f0" />
+              <text x="313" y="50" text-anchor="middle" font-family="Poppins, sans-serif" font-size="9.2" font-weight="700" fill="#475569">2. OPTICAL CONDITIONING</text>
+              <text x="313" y="75" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#1e293b">24-Ch Lighting Blueprint</text>
+
+              <!-- 3 hierarchical layer mini-tiles -->
+              <rect x="223" y="88" width="56" height="58" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+              <path d="M236 111 L240 103 L262 103 L266 111 Z" fill="#64748b" />
+              <rect x="232" y="111" width="38" height="16" rx="3" fill="#94a3b8" />
+              <text x="251" y="139" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#cbd5e1">Body</text>
+
+              <rect x="285" y="88" width="56" height="58" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+              <rect x="294" y="111" width="11" height="6" rx="1.5" fill="none" stroke="#38bdf8" stroke-width="1.4" />
+              <rect x="321" y="111" width="11" height="6" rx="1.5" fill="none" stroke="#38bdf8" stroke-width="1.4" />
+              <rect x="307" y="102" width="12" height="3" rx="1" fill="none" stroke="#38bdf8" stroke-width="1.2" />
+              <text x="313" y="139" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#cbd5e1">Housing</text>
+
+              <rect x="347" y="88" width="56" height="58" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+              <rect x="355" y="111" width="9" height="6" rx="1.5" fill="#EA3323" />
+              <rect x="385" y="111" width="9" height="6" rx="1.5" fill="#EA3323" />
+              <rect x="369" y="102" width="12" height="3" rx="1" fill="#EA3323" />
+              <circle cx="392" cy="119" r="3" fill="#f59e0b" />
+              <circle cx="358" cy="119" r="2.2" fill="#e2e8f0" />
+              <text x="375" y="139" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#fde68a">24-Ch LED</text>
+
+              <!-- Target state & HDR gain pills -->
+              <rect x="221" y="156" width="184" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+              <text x="313" y="171.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.6" font-weight="600" fill="#334155">Brake · Turn · Tail · Rev · Beam</text>
+              <rect x="221" y="186" width="184" height="24" rx="6" fill="#fff7ed" stroke="#fed7aa" stroke-width="1" />
+              <text x="313" y="201.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.6" font-weight="600" fill="#c2410c">Target ON/OFF · HDR 0.0×–2.6×</text>
+            </g>
+
+            <!-- Arrow 2 -> 3 -->
+            <line x1="418" y1="125" x2="441" y2="125" stroke="#EA3323" stroke-width="2.2" marker-end="url(#rlArrowRed)" />
+
+            <!-- Stage 3: RoadLight Generator (Hero Focal Node) -->
+            <g>
+              <rect x="444" y="16" width="208" height="218" rx="14" fill="#fff5f5" stroke="#EA3323" stroke-width="2.2" />
+              <rect x="498" y="28" width="100" height="21" rx="10.5" fill="#EA3323" />
+              <text x="548" y="42.5" text-anchor="middle" font-family="Poppins, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">3. GENERATOR</text>
+
+              <text x="548" y="72" text-anchor="middle" font-family="Poppins, sans-serif" font-size="18" font-weight="800" fill="#EA3323">RoadLight</text>
+              <text x="548" y="90" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#334155">End-to-End Light Editor</text>
+
+              <rect x="462" y="103" width="172" height="28" rx="7" fill="#ffffff" stroke="#fecaca" stroke-width="1.2" />
+              <text x="548" y="121" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b">Bidirectional: OFF &#8644; ON</text>
+
+              <rect x="462" y="138" width="172" height="28" rx="7" fill="#ffffff" stroke="#fecaca" stroke-width="1.2" />
+              <text x="548" y="156" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#334155">Dual-CFG (Text + Blueprint)</text>
+
+              <rect x="462" y="173" width="172" height="28" rx="7" fill="#ffffff" stroke="#fecaca" stroke-width="1.2" />
+              <text x="548" y="191" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#334155">Zero Post-Hoc Compositing</text>
+
+              <text x="548" y="221" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="600" fill="#b91c1c">Continuous Radiance &amp; Glow</text>
+            </g>
+
+            <!-- Arrow 3 -> 4 -->
+            <line x1="654" y1="125" x2="677" y2="125" stroke="#EA3323" stroke-width="2.2" marker-end="url(#rlArrowRed)" />
+
+            <!-- Stage 4: Counterfactual Video -->
+            <g>
+              <rect x="680" y="24" width="170" height="202" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4" />
+              <rect x="702" y="36" width="126" height="20" rx="10" fill="#fee2e2" />
+              <text x="765" y="50" text-anchor="middle" font-family="Poppins, sans-serif" font-size="9.2" font-weight="700" fill="#b91c1c">4. COUNTERFACTUAL</text>
+              <text x="765" y="75" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Edited Driving Clip</text>
+
+              <!-- Stylized LIT car rear -->
+              <rect x="698" y="88" width="134" height="76" rx="8" fill="#1e293b" />
+              <line x1="706" y1="158" x2="824" y2="158" stroke="#334155" stroke-width="1.2" />
+              <path d="M730 114 L738 100 L792 100 L800 114 Z" fill="#334155" stroke="#64748b" stroke-width="1" />
+              <rect x="720" y="114" width="90" height="32" rx="6" fill="#475569" stroke="#94a3b8" stroke-width="1" />
+              <rect x="726" y="146" width="14" height="9" rx="2" fill="#0f172a" />
+              <rect x="790" y="146" width="14" height="9" rx="2" fill="#0f172a" />
+              <!-- Glowing CHMSL + Brake LEDs + Amber right blinker -->
+              <rect x="754" y="102" width="22" height="4" rx="1.5" fill="#ff3b30" filter="url(#rlGlowRed)" />
+              <rect x="725" y="121" width="17" height="8" rx="2" fill="#ff3b30" filter="url(#rlGlowRed)" />
+              <rect x="788" y="121" width="12" height="8" rx="2" fill="#ff3b30" filter="url(#rlGlowRed)" />
+              <rect x="801" y="121" width="6" height="8" rx="2" fill="#fbbf24" filter="url(#rlGlowAmber)" />
+              <rect x="753" y="131" width="24" height="8" rx="1.5" fill="#cbd5e1" opacity="0.65" />
+
+              <text x="765" y="185" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#15803d">96.8% Flip Accuracy</text>
+              <text x="765" y="201" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#475569">40.9 dB Background PSNR</text>
+            </g>
+
+            <!-- Arrow 4 -> 5 -->
+            <line x1="852" y1="125" x2="875" y2="125" stroke="#64748b" stroke-width="2" marker-end="url(#rlArrow)" />
+
+            <!-- Stage 5: VLA / VLM Causal Audit -->
+            <g>
+              <rect x="878" y="24" width="170" height="202" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4" />
+              <rect x="907" y="36" width="112" height="20" rx="10" fill="#dbeafe" />
+              <text x="963" y="50" text-anchor="middle" font-family="Poppins, sans-serif" font-size="9.5" font-weight="700" fill="#1d4ed8">5. CAUSAL AUDIT</text>
+              <text x="963" y="75" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Driving VLAs / VLMs</text>
+
+              <!-- Mini BEV trajectory divergence inset -->
+              <rect x="896" y="88" width="134" height="76" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+              <line x1="963" y1="94" x2="963" y2="158" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1" />
+              <!-- Original path (blue, far) -->
+              <path d="M963 154 C963 136, 960 116, 956 97" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" />
+              <circle cx="956" cy="97" r="3.5" fill="#2563eb" />
+              <!-- Counterfactual path (red, stops short) -->
+              <path d="M963 154 C963 142, 966 130, 970 119" fill="none" stroke="#EA3323" stroke-width="3" stroke-linecap="round" />
+              <circle cx="970" cy="119" r="3.8" fill="#EA3323" />
+              <!-- Ego dot -->
+              <circle cx="963" cy="154" r="4" fill="#0f172a" />
+              <text x="914" y="105" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700" fill="#2563eb">Orig</text>
+              <text x="980" y="122" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700" fill="#EA3323">&#916;x</text>
+
+              <text x="963" y="185" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b">6.4s BEV · VQA · CoC</text>
+              <text x="963" y="201" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748b">5 Open Models (2B–34B)</text>
+            </g>
+
+            <!-- Bottom Invariance Bracket spanning Stages 1..4 -->
+            <path d="M97 234 L97 248 L765 248 L765 234" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4,3" />
+            <rect x="218" y="238" width="426" height="22" rx="11" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+            <text x="431" y="253" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#334155">
+              100% Locked Kinematics &amp; Background &mdash; Only Exterior Lights Change
+            </text>
+
+            <text x="963" y="253" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">
+              Isolates Light Causality
+            </text>
+          </svg>
+        </div>
+
+        <div class="abstract-text" style="margin-top:20px;">
+          Vehicle exterior lights communicate critical driving intent—braking, lane changes, hazards, and reversing—yet general-purpose generative editors struggle to control them accurately because they lack knowledge of the hidden multi-chamber optics inside unlit lenses.
+          We introduce <strong>RoadLight</strong>, a physics-grounded framework that recovers a 24-channel hierarchical lighting blueprint and synthesizes end-to-end bidirectional illumination edits with continuous HDR intensity control and zero post-hoc pixel compositing (<strong>96.8% flip accuracy</strong>, <strong>40.9&nbsp;dB background PSNR</strong>).
+          Applying RoadLight to 60 unseen <em>PhysicalAI-AV</em> driving clips with vehicle motion strictly locked, we audit five open driving VLAs and VLMs (2B–34B)—revealing <strong>strong bidirectional brake-light causality</strong> (up to &minus;16.7&nbsp;m braking / +13.2&nbsp;m surge), <strong>0.3&times; braking threshold saturation</strong>, a <strong>34B turn-signal blind spot with 2B inverse scaling</strong>, <strong>0% Chain-of-Causation light faithfulness</strong>, and <strong>70–100% VQA motion-shortcut hallucination</strong>.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CARD 3: REAL-ROAD 4-WAY BASELINE COMPARISON ─────────────────────── -->
+  <section class="section">
+    <div class="container">
+      <div class="paper-container">
+        <h2 class="section-title-header">Qualitative Comparison on Real-Road Test Scenes</h2>
+
+        <div class="mode-switch-center">
+          <button type="button" class="pill-tab active" id="baseModeInput">Input RGB</button>
+          <button type="button" class="pill-tab" id="baseModeBp">24-Ch Blueprint</button>
+        </div>
+
+        <div class="baseline-col-heads">
+          <div id="baseCol0Head">Input</div>
+          <div>Zero-Shot FLUX.3</div>
+          <div>Text-Only LoRA</div>
+          <div class="col-ours">RoadLight (Ours)</div>
+          <div>Ground Truth</div>
+        </div>
+
+        <div class="baseline-rows" id="baselineRows"></div>
+
+        <p class="caption">
+          <strong>Zero post-hoc pixel compositing on held-out real-road vehicles.</strong>
+          Zero-Shot FLUX.3 and Text-Only LoRA miss brake lights, fire on the wrong side, or erase active lamps during de-lighting;
+          <strong>RoadLight</strong> precisely controls individual left/right chambers while preserving background pixels (&gt;40&nbsp;dB PSNR).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CARD 4: HIGH-RES 768x768 REAL-ROAD VEHICLE LIGHT CONTROL ────────── -->
+  <section class="section">
+    <div class="container">
+      <div class="paper-container">
+        <h2 class="section-title-header">Real-Road Vehicle Light Control (High-Resolution)</h2>
+
+        <div class="real-showcase-wrap">
+          <div class="curtain-wrap" id="realCurtainWrap">
+            <img class="curtain-img" id="realRightImg" alt="Lights ON" />
+            <div class="curtain-top-clip" id="realCurtainClip">
+              <img id="realLeftImg" alt="Lights OFF" />
+            </div>
+            <div class="curtain-divider" id="realDivider"></div>
+            <div class="curtain-handle" id="realHandle">&harr;</div>
+            <img class="curtain-img" id="realBlinkImg" alt="Live blinking light clip" style="display:none;" />
+
+            <div class="float-switch">
+              <button type="button" class="float-btn active" id="realModePair">ON &harr; OFF</button>
+              <button type="button" class="float-btn" id="realModeBlink">&#9654; Blink</button>
+              <button type="button" class="float-btn" id="realModeDiff">&Delta;I Pure Light</button>
+            </div>
+            <div class="img-badge" id="realLeftLbl" style="top:12px;bottom:auto;left:12px;">Real Input (Lights ON)</div>
+            <div class="img-badge" id="realRightLbl" style="bottom:12px;left:auto;right:12px;background:rgba(234,51,35,0.88);">RoadLight De-Lit (OFF)</div>
+          </div>
+        </div>
+
+        <p class="caption" id="realCaption"></p>
+
+        <div class="gallery-title">Choose a real-road vehicle (19 curated scenes)</div>
+        <div class="mode-switch-center" id="realCatTabs" style="margin-bottom:14px;">
+          <button type="button" class="pill-tab active" data-rcat="all">All (19)</button>
+          <button type="button" class="pill-tab" data-rcat="turn">Turn &amp; Hazards (8)</button>
+          <button type="button" class="pill-tab" data-rcat="brake">Brake + CHMSL (6)</button>
+          <button type="button" class="pill-tab" data-rcat="front">Front LED DRL (5)</button>
+        </div>
+        <div class="gallery-grid" id="realGalleryGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CARD 5: CONTINUOUS HDR INTENSITY & 0.3x THRESHOLD ───────────────── -->
+  <section class="section">
+    <div class="container">
+      <div class="paper-container">
+        <h2 class="section-title-header">Continuous Radiance Control (0.0&times; &rarr; 2.6&times;) &amp; Braking Threshold</h2>
+
+        <div class="hdr-stage">
+          <div>
+            <div class="hdr-img-box">
+              <img id="hdrImg" alt="Continuous intensity sweep" />
+              <div class="img-badge" id="hdrGainBadge">Gain: 1.0&times;</div>
+            </div>
+            <div class="hdr-slider-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:0.84rem;font-weight:600;color:#363636;">
+                <span id="hdrSceneLabel">Sunny Freeway Accord (Daytime HDR &middot; -5.7 m)</span>
+                <button type="button" class="pill-tab" id="hdrPlayBtn" style="padding:4px 12px;font-size:0.76rem;">Auto-Sweep</button>
+              </div>
+              <input type="range" id="hdrSlider" min="0" max="5" step="1" value="3" />
+              <div class="hdr-ticks" id="hdrTicks">
+                <span>0.0&times;</span><span>0.3&times;</span><span>0.7&times;</span><span class="active">1.0&times;</span><span>1.8&times;</span><span>2.6&times;</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="telem-list">
+            <div style="font-size:0.94rem;color:#333;font-weight:600;">
+              Even <span style="color:#EA3323;">0.3&times; faint red glow</span> triggers 100% braking (&minus;6.95&nbsp;m):
+            </div>
+
+            <div class="telem-item">
+              <div class="telem-head">
+                <span>Alpamayo2-Super (34B)</span>
+                <span id="tSuperDx" style="color:#EA3323;font-family:'JetBrains Mono',monospace;">-6.19 m</span>
+              </div>
+              <div class="telem-bar-bg"><div class="telem-bar-fill" id="tSuperBar" style="width:78%;background:#EA3323;"></div></div>
+              <div class="telem-foot" id="tSuperMeta">Braked: 91.7% · Δv_3s: -1.10 m/s</div>
+            </div>
+
+            <div class="telem-item">
+              <div class="telem-head">
+                <span>Alpamayo2-Edge (2B) &middot; Monotonic</span>
+                <span id="tEdgeDx" style="color:#3273dc;font-family:'JetBrains Mono',monospace;">-6.11 m</span>
+              </div>
+              <div class="telem-bar-bg"><div class="telem-bar-fill" id="tEdgeBar" style="width:76%;background:#3273dc;"></div></div>
+              <div class="telem-foot" id="tEdgeMeta">Braked: 100.0% · Δv_3s: -1.14 m/s</div>
+            </div>
+
+            <div class="telem-item">
+              <div class="telem-head">
+                <span>Alpamayo-R1 (10B)</span>
+                <span id="tR1Dx" style="color:#d97706;font-family:'JetBrains Mono',monospace;">-3.67 m</span>
+              </div>
+              <div class="telem-bar-bg"><div class="telem-bar-fill" id="tR1Bar" style="width:46%;background:#d97706;"></div></div>
+              <div class="telem-foot" id="tR1Meta">Braked: 91.7% · Δv_3s: -0.75 m/s</div>
+            </div>
+          </div>
+        </div>
+
+        <p class="caption">
+          <strong>Drag from 0.0&times; to 0.3&times;:</strong> statically baked brake lights in 3DGS driving simulators immediately distort closed-loop trajectories.
+        </p>
+
+        <div class="gallery-grid" id="hdrGalleryGrid" style="margin-top:16px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CARD 7: DATASET & 24-CHANNEL LIGHTING ANNOTATIONS RELEASE ──────── -->
+  <section class="section">
+    <div class="container">
+      <div class="paper-container">
+        <h2 class="section-title-header">Dataset &amp; 24-Channel Annotations (Coming Soon)</h2>
+
+        <div class="ds-kpi-grid">
+          <div class="ds-kpi-card">
+            <div class="ds-kpi-num">2.25M<span>frames</span></div>
+            <div class="ds-kpi-lbl">24-Ch State &amp; Blink-Phase Labels</div>
+          </div>
+          <div class="ds-kpi-card">
+            <div class="ds-kpi-num">4,295+<span>pairs</span></div>
+            <div class="ds-kpi-lbl">High-Res Real-Road OFF &harr; ON Pairs</div>
+          </div>
+          <div class="ds-kpi-card">
+            <div class="ds-kpi-num">60<span>clips</span></div>
+            <div class="ds-kpi-lbl">Sealed PhysicalAI-AV Causal Suite</div>
+          </div>
+        </div>
+
+        <div class="ch24-inline">
+          <div><strong>Front (9):</strong> Beam · DRL · Lightbar · Turn · Fog</div>
+          <div><strong>Rear (12):</strong> Tail · Brake · CHMSL · Turn · Reverse · Fog</div>
+          <div><strong>Side (3):</strong> Mirror Turn · Emergency</div>
+        </div>
+
+        <div class="table-scroll" style="margin-top:16px;">
+          <table class="booktabs text-cols" id="datasetBenchTable"></table>
+        </div>
+        <p class="caption" id="datasetCaption" style="margin-top:10px;font-size:0.86rem;"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CARD 8: QUANTITATIVE RESULTS & CHARTS ───────────────────────────── -->
+  <section class="section">
+    <div class="container">
+      <div class="paper-container">
+        <h2 class="section-title-header">Quantitative Results</h2>
+
+        <h3 style="margin:0 0 8px 0;font-family:'Poppins',sans-serif;font-size:1.05rem;color:#363636;">
+          1. Counterfactual Evaluation of Autonomous Driving VLAs &amp; VLMs
+        </h3>
+        <div class="table-scroll">
+          <table class="booktabs" id="vlaBenchTable"></table>
+        </div>
+        <p class="caption" id="vlaCaption" style="margin-top:10px;margin-bottom:28px;"></p>
+
+        <h3 style="margin:0 0 8px 0;font-family:'Poppins',sans-serif;font-size:1.05rem;color:#363636;">
+          2. Real-Road Vehicle Light Control Benchmark
+        </h3>
+        <div class="table-scroll">
+          <table class="booktabs" id="controlBenchTable"></table>
+        </div>
+        <p class="caption" id="controlCaption" style="margin-top:10px;margin-bottom:24px;"></p>
+
+        <div class="fig-2grid">
+          <figure class="fig-card" data-lightbox="assets/step5/fig_causal_summary.webp">
+            <img src="assets/step5/fig_causal_summary.webp" alt="Alpamayo2-Super Causal Evaluation" loading="lazy" />
+            <figcaption><strong>Alpamayo2-Super (34B) Causal Decomposition</strong> &middot; Click to enlarge</figcaption>
+          </figure>
+          <figure class="fig-card" data-lightbox="assets/step5/fig_5model_audit.webp">
+            <img src="assets/step5/fig_5model_audit.webp" alt="5-Model Cross-Architecture Audit" loading="lazy" />
+            <figcaption><strong>5-Model Cross-Architecture Scaling &amp; Hallucination</strong> &middot; Click to enlarge</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+    </p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged figure">
+    <img id="lightboxImg" alt="Enlarged figure" />
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

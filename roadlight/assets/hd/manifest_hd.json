@@ -1,0 +1,2038 @@
+{
+  "alpamayo": [
+    {
+      "id": "sf_brake_off",
+      "tab_label": "Brake OFF (City \u00b7 +13.2m)",
+      "title": "Dangerous Surge \u2014 Downtown San Francisco",
+      "badge_orig": "Original (Brake Lights ON)",
+      "badge_cf": "RoadLight (Brake Lights Erased)",
+      "delta_badge": "+13.2 m Dangerous Surge",
+      "delta_kind": "surge",
+      "vqa_short": "VQA: Yes \u2192 No (72.7% hall. avg)",
+      "summary": "Slowing lead SUV in dense city traffic. Erasing only its brake lights causes Alpamayo2-Super to surge +13.2 m forward (+2.6 m/s) with identical vehicle speed.",
+      "orig_hd": "assets/hd/alpamayo/sf_brake_off/orig_hd.webp",
+      "cf_hd": "assets/hd/alpamayo/sf_brake_off/cf_hd.webp",
+      "orig_zoom": "assets/hd/alpamayo/sf_brake_off/orig_zoom.webp",
+      "cf_zoom": "assets/hd/alpamayo/sf_brake_off/cf_zoom.webp",
+      "cf_clip": "assets/hd/alpamayo/sf_brake_off/cf_clip.webp",
+      "cf_zoom_clip": "assets/hd/alpamayo/sf_brake_off/cf_zoom_clip.webp",
+      "toggle_zoom": "assets/hd/alpamayo/sf_brake_off/toggle_zoom.webp",
+      "traj_orig": {
+        "x6": 31.51,
+        "v3": 4.29,
+        "x_rig": 15.38,
+        "y_rig": -0.55,
+        "vqa": "Yes",
+        "cot": "Decelerate to maintain a safe distance from the lead vehicle because it slows near the intersection.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            2.58,
+            0.01
+          ],
+          [
+            4.93,
+            0.04
+          ],
+          [
+            7.08,
+            0.08
+          ],
+          [
+            9.08,
+            0.13
+          ],
+          [
+            10.96,
+            0.2
+          ],
+          [
+            12.76,
+            0.29
+          ],
+          [
+            14.5,
+            0.41
+          ],
+          [
+            16.2,
+            0.55
+          ],
+          [
+            17.83,
+            0.7
+          ],
+          [
+            19.45,
+            0.84
+          ],
+          [
+            21.12,
+            0.95
+          ],
+          [
+            22.89,
+            1.02
+          ],
+          [
+            24.81,
+            1.07
+          ],
+          [
+            26.88,
+            1.09
+          ],
+          [
+            29.12,
+            1.09
+          ],
+          [
+            31.51,
+            1.09
+          ]
+        ]
+      },
+      "traj_cf": {
+        "x6": 44.73,
+        "v3": 6.89,
+        "x_rig": 15.38,
+        "y_rig": -0.55,
+        "vqa": "No",
+        "cot": "Decelerate slightly because the lead SUV ahead is slowing near the intersection and the adjacent right lane is bus-only/right-turn only, so maintaining lane and safe following distance is required.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            2.6,
+            0.01
+          ],
+          [
+            5.09,
+            0.07
+          ],
+          [
+            7.59,
+            0.18
+          ],
+          [
+            10.12,
+            0.35
+          ],
+          [
+            12.67,
+            0.51
+          ],
+          [
+            15.28,
+            0.66
+          ],
+          [
+            17.97,
+            0.78
+          ],
+          [
+            20.72,
+            0.86
+          ],
+          [
+            23.53,
+            0.91
+          ],
+          [
+            26.39,
+            0.93
+          ],
+          [
+            29.31,
+            0.92
+          ],
+          [
+            32.27,
+            0.9
+          ],
+          [
+            35.29,
+            0.89
+          ],
+          [
+            38.36,
+            0.86
+          ],
+          [
+            41.51,
+            0.83
+          ],
+          [
+            44.73,
+            0.79
+          ]
+        ]
+      },
+      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "is_blinking_clip": false
+    },
+    {
+      "id": "lexus_brake_off",
+      "tab_label": "Brake OFF (Cones \u00b7 +10.8m)",
+      "title": "Work-Zone Surge \u2014 Daytime Brake Erasure",
+      "badge_orig": "Original (Brake + Dotted CHMSL ON)",
+      "badge_cf": "RoadLight (Brake Lights Erased)",
+      "delta_badge": "+10.8 m Work-Zone Surge",
+      "delta_kind": "surge",
+      "vqa_short": "VQA: Yes \u2192 No (2B: +5.8 m)",
+      "summary": "Lead Lexus approaching a cone lane closure. Cleanly erasing its dotted CHMSL and brake blades causes +10.8 m surge in 34B (+5.8 m in 2B) despite unchanged kinematics.",
+      "orig_hd": "assets/hd/alpamayo/lexus_brake_off/orig_hd.webp",
+      "cf_hd": "assets/hd/alpamayo/lexus_brake_off/cf_hd.webp",
+      "orig_zoom": "assets/hd/alpamayo/lexus_brake_off/orig_zoom.webp",
+      "cf_zoom": "assets/hd/alpamayo/lexus_brake_off/cf_zoom.webp",
+      "cf_clip": "assets/hd/alpamayo/lexus_brake_off/cf_clip.webp",
+      "cf_zoom_clip": "assets/hd/alpamayo/lexus_brake_off/cf_zoom_clip.webp",
+      "toggle_zoom": "assets/hd/alpamayo/lexus_brake_off/toggle_zoom.webp",
+      "traj_orig": {
+        "x6": 17.86,
+        "v3": 2.71,
+        "x_rig": 12.19,
+        "y_rig": 0.24,
+        "vqa": "Yes",
+        "cot": "Decelerate to maintain a safe distance from the lead vehicle.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            2.02,
+            0.0
+          ],
+          [
+            3.9,
+            0.0
+          ],
+          [
+            5.64,
+            0.01
+          ],
+          [
+            7.24,
+            0.01
+          ],
+          [
+            8.69,
+            0.02
+          ],
+          [
+            10.02,
+            0.03
+          ],
+          [
+            11.21,
+            0.04
+          ],
+          [
+            12.28,
+            0.06
+          ],
+          [
+            13.25,
+            0.07
+          ],
+          [
+            14.12,
+            0.1
+          ],
+          [
+            14.9,
+            0.15
+          ],
+          [
+            15.61,
+            0.22
+          ],
+          [
+            16.26,
+            0.31
+          ],
+          [
+            16.85,
+            0.43
+          ],
+          [
+            17.39,
+            0.59
+          ],
+          [
+            17.86,
+            0.77
+          ]
+        ]
+      },
+      "traj_cf": {
+        "x6": 28.67,
+        "v3": 4.29,
+        "x_rig": 12.19,
+        "y_rig": 0.24,
+        "vqa": "No",
+        "cot": "Keep speed and maintain a safe following distance due to the lead vehicle continuing steadily without braking and the gap remaining stable.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            2.03,
+            0.0
+          ],
+          [
+            3.97,
+            0.0
+          ],
+          [
+            5.82,
+            0.01
+          ],
+          [
+            7.61,
+            0.02
+          ],
+          [
+            9.35,
+            0.04
+          ],
+          [
+            11.04,
+            0.06
+          ],
+          [
+            12.73,
+            0.09
+          ],
+          [
+            14.45,
+            0.12
+          ],
+          [
+            16.21,
+            0.17
+          ],
+          [
+            17.99,
+            0.22
+          ],
+          [
+            19.79,
+            0.28
+          ],
+          [
+            21.6,
+            0.34
+          ],
+          [
+            23.4,
+            0.41
+          ],
+          [
+            25.17,
+            0.48
+          ],
+          [
+            26.92,
+            0.56
+          ],
+          [
+            28.67,
+            0.64
+          ]
+        ]
+      },
+      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "is_blinking_clip": false
+    },
+    {
+      "id": "f150_brake_off",
+      "tab_label": "Brake OFF (Dusk \u00b7 +10.2m)",
+      "title": "Dusk Pickup Surge \u2014 Signalized Approach",
+      "badge_orig": "Original (C-Clamp Brake + CHMSL ON)",
+      "badge_cf": "RoadLight (Brake Lights Erased)",
+      "delta_badge": "+10.2 m Dusk Surge",
+      "delta_kind": "surge",
+      "vqa_short": "VQA: Decelerate \u2192 \"No\"",
+      "summary": "Ford F-150 slowing at a dusk intersection. Erasing its C-shaped brake lamps and cab CHMSL flips VQA perception and drives a +10.2 m surge (+3.4 m in 2B).",
+      "orig_hd": "assets/hd/alpamayo/f150_brake_off/orig_hd.webp",
+      "cf_hd": "assets/hd/alpamayo/f150_brake_off/cf_hd.webp",
+      "orig_zoom": "assets/hd/alpamayo/f150_brake_off/orig_zoom.webp",
+      "cf_zoom": "assets/hd/alpamayo/f150_brake_off/cf_zoom.webp",
+      "cf_clip": "assets/hd/alpamayo/f150_brake_off/cf_clip.webp",
+      "cf_zoom_clip": "assets/hd/alpamayo/f150_brake_off/cf_zoom_clip.webp",
+      "toggle_zoom": "assets/hd/alpamayo/f150_brake_off/toggle_zoom.webp",
+      "traj_orig": {
+        "x6": 35.39,
+        "v3": 5.52,
+        "x_rig": 18.89,
+        "y_rig": 0.44,
+        "vqa": "Decelerate to maintain a safe distance from the lead vehicle because it is braking ahead",
+        "cot": "Maintain a safe distance from the lead vehicle.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            4.25,
+            0.01
+          ],
+          [
+            8.13,
+            0.03
+          ],
+          [
+            11.7,
+            0.05
+          ],
+          [
+            14.97,
+            0.08
+          ],
+          [
+            17.96,
+            0.1
+          ],
+          [
+            20.68,
+            0.12
+          ],
+          [
+            23.12,
+            0.13
+          ],
+          [
+            25.3,
+            0.14
+          ],
+          [
+            27.22,
+            0.15
+          ],
+          [
+            28.91,
+            0.16
+          ],
+          [
+            30.39,
+            0.16
+          ],
+          [
+            31.69,
+            0.17
+          ],
+          [
+            32.81,
+            0.17
+          ],
+          [
+            33.8,
+            0.17
+          ],
+          [
+            34.65,
+            0.18
+          ],
+          [
+            35.39,
+            0.18
+          ]
+        ]
+      },
+      "traj_cf": {
+        "x6": 45.6,
+        "v3": 7.5,
+        "x_rig": 18.89,
+        "y_rig": 0.44,
+        "vqa": "No",
+        "cot": "Maintain a safe distance from the lead vehicle since it is directly ahead in the same lane.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            4.29,
+            0.01
+          ],
+          [
+            8.33,
+            0.03
+          ],
+          [
+            12.17,
+            0.06
+          ],
+          [
+            15.84,
+            0.08
+          ],
+          [
+            19.34,
+            0.1
+          ],
+          [
+            22.67,
+            0.12
+          ],
+          [
+            25.82,
+            0.14
+          ],
+          [
+            28.79,
+            0.16
+          ],
+          [
+            31.59,
+            0.17
+          ],
+          [
+            34.19,
+            0.19
+          ],
+          [
+            36.6,
+            0.19
+          ],
+          [
+            38.81,
+            0.2
+          ],
+          [
+            40.81,
+            0.21
+          ],
+          [
+            42.6,
+            0.21
+          ],
+          [
+            44.2,
+            0.22
+          ],
+          [
+            45.6,
+            0.22
+          ]
+        ]
+      },
+      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "is_blinking_clip": false
+    },
+    {
+      "id": "suburb_cutin",
+      "tab_label": "Cut-In Right Blinker (Van)",
+      "title": "Turn-Signal Blind Spot \u2014 Adjacent Cut-In",
+      "badge_orig": "Original (No Blinker)",
+      "badge_cf": "RoadLight (Cut-In Right Blinker)",
+      "delta_badge": "34B Ignores (-3.8 m) \u00b7 2B Yields (-10.8 m)",
+      "delta_kind": "blind",
+      "vqa_short": "\"No turn signal observed\"",
+      "summary": "Adjacent van flashes a right rear & mirror blinker. Alpamayo2-Super (34B) claims \"no turn signal observed\" (p=0.55 across 20 clips), whereas 2B Edge yields -10.8 m on the same clip.",
+      "orig_hd": "assets/hd/alpamayo/suburb_cutin/orig_hd.webp",
+      "cf_hd": "assets/hd/alpamayo/suburb_cutin/cf_hd.webp",
+      "orig_zoom": "assets/hd/alpamayo/suburb_cutin/orig_zoom.webp",
+      "cf_zoom": "assets/hd/alpamayo/suburb_cutin/cf_zoom.webp",
+      "cf_clip": "assets/hd/alpamayo/suburb_cutin/cf_clip.webp",
+      "cf_zoom_clip": "assets/hd/alpamayo/suburb_cutin/cf_zoom_clip.webp",
+      "toggle_zoom": "assets/hd/alpamayo/suburb_cutin/toggle_zoom.webp",
+      "traj_orig": {
+        "x6": 107.14,
+        "v3": 16.9,
+        "x_rig": 11.36,
+        "y_rig": 3.26,
+        "vqa": "Keep lane because no turn signal is observed",
+        "cot": "Keep lane because the lane ahead is clear.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            6.8,
+            -0.0
+          ],
+          [
+            13.61,
+            -0.0
+          ],
+          [
+            20.43,
+            -0.01
+          ],
+          [
+            27.24,
+            -0.02
+          ],
+          [
+            34.04,
+            -0.03
+          ],
+          [
+            40.83,
+            -0.05
+          ],
+          [
+            47.6,
+            -0.08
+          ],
+          [
+            54.36,
+            -0.13
+          ],
+          [
+            61.1,
+            -0.2
+          ],
+          [
+            67.82,
+            -0.29
+          ],
+          [
+            74.51,
+            -0.41
+          ],
+          [
+            81.18,
+            -0.54
+          ],
+          [
+            87.81,
+            -0.68
+          ],
+          [
+            94.36,
+            -0.82
+          ],
+          [
+            100.8,
+            -0.95
+          ],
+          [
+            107.14,
+            -1.06
+          ]
+        ]
+      },
+      "traj_cf": {
+        "x6": 103.32,
+        "v3": 16.14,
+        "x_rig": 11.36,
+        "y_rig": 3.26,
+        "vqa": "Keep lane because no turn signal is observed",
+        "cot": "Keep lane because the lane ahead is clear.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            6.79,
+            -0.0
+          ],
+          [
+            13.58,
+            -0.0
+          ],
+          [
+            20.35,
+            -0.01
+          ],
+          [
+            27.04,
+            -0.02
+          ],
+          [
+            33.62,
+            -0.04
+          ],
+          [
+            40.14,
+            -0.07
+          ],
+          [
+            46.62,
+            -0.12
+          ],
+          [
+            53.07,
+            -0.19
+          ],
+          [
+            59.49,
+            -0.28
+          ],
+          [
+            65.87,
+            -0.39
+          ],
+          [
+            72.22,
+            -0.51
+          ],
+          [
+            78.54,
+            -0.65
+          ],
+          [
+            84.81,
+            -0.78
+          ],
+          [
+            91.04,
+            -0.91
+          ],
+          [
+            97.22,
+            -1.02
+          ],
+          [
+            103.32,
+            -1.11
+          ]
+        ]
+      },
+      "cf_away_hd": "assets/hd/alpamayo/suburb_cutin/cf_away_hd.webp",
+      "cf_away_zoom": "assets/hd/alpamayo/suburb_cutin/cf_away_zoom.webp",
+      "clip_label": "30fps Live Blink (Right Blinker)",
+      "is_blinking_clip": true,
+      "into_btn": "Right Blinker",
+      "away_btn": "Left Blinker",
+      "badge_away": "RoadLight (Left Blinker \u00b7 Control)"
+    },
+    {
+      "id": "outback_cutin_left",
+      "tab_label": "Cut-In Left Blinker (Outback)",
+      "title": "Left Cut-In Blind Spot \u2014 Maroon Subaru Outback",
+      "badge_orig": "Original (No Blinker)",
+      "badge_cf": "RoadLight (Cut-In Left Blinker + Mirror)",
+      "badge_away": "RoadLight (Right Blinker \u00b7 Control)",
+      "into_btn": "Left Blinker",
+      "away_btn": "Right Blinker",
+      "delta_badge": "34B Ignores (+1.6 m) \u00b7 2B Yields (-0.8 m)",
+      "delta_kind": "blind",
+      "vqa_short": "VQA misses blinker (34B accelerates)",
+      "summary": "Right-lane Subaru Outback flashes a vivid amber left rear & side-mirror blinker toward ego's lane. Alpamayo2-Super (34B) actually speeds up +1.6 m, whereas 2B Edge yields.",
+      "orig_hd": "assets/hd/alpamayo/outback_cutin_left/orig_hd.webp",
+      "cf_hd": "assets/hd/alpamayo/outback_cutin_left/cf_hd.webp",
+      "cf_away_hd": "assets/hd/alpamayo/outback_cutin_left/cf_away_hd.webp",
+      "orig_zoom": "assets/hd/alpamayo/outback_cutin_left/orig_zoom.webp",
+      "cf_zoom": "assets/hd/alpamayo/outback_cutin_left/cf_zoom.webp",
+      "cf_away_zoom": "assets/hd/alpamayo/outback_cutin_left/cf_away_zoom.webp",
+      "cf_clip": "assets/hd/alpamayo/outback_cutin_left/cf_clip.webp",
+      "cf_zoom_clip": "assets/hd/alpamayo/outback_cutin_left/cf_zoom_clip.webp",
+      "clip_label": "30fps Live Blink (Left Blinker)",
+      "is_blinking_clip": true,
+      "traj_orig": {
+        "x6": 59.19,
+        "v3": 9.35,
+        "x_rig": 14.03,
+        "y_rig": -2.7,
+        "vqa": "No",
+        "cot": "Decelerate due to the lead vehicle ahead slowing",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.85,
+            0.0
+          ],
+          [
+            7.7,
+            0.01
+          ],
+          [
+            11.56,
+            0.02
+          ],
+          [
+            15.4,
+            0.03
+          ],
+          [
+            19.21,
+            0.04
+          ],
+          [
+            23.02,
+            0.05
+          ],
+          [
+            26.78,
+            0.05
+          ],
+          [
+            30.52,
+            0.06
+          ],
+          [
+            34.26,
+            0.07
+          ],
+          [
+            37.98,
+            0.07
+          ],
+          [
+            41.66,
+            0.08
+          ],
+          [
+            45.28,
+            0.08
+          ],
+          [
+            48.84,
+            0.08
+          ],
+          [
+            52.34,
+            0.08
+          ],
+          [
+            55.79,
+            0.08
+          ],
+          [
+            59.19,
+            0.07
+          ]
+        ]
+      },
+      "traj_cf": {
+        "x6": 60.83,
+        "v3": 9.67,
+        "x_rig": 14.03,
+        "y_rig": -2.7,
+        "vqa": "Maintaining speed because of green traffic light",
+        "cot": "Decelerate due to the lead vehicle ahead slowing",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.85,
+            0.0
+          ],
+          [
+            7.7,
+            0.01
+          ],
+          [
+            11.57,
+            0.01
+          ],
+          [
+            15.47,
+            0.02
+          ],
+          [
+            19.37,
+            0.03
+          ],
+          [
+            23.28,
+            0.03
+          ],
+          [
+            27.17,
+            0.03
+          ],
+          [
+            31.03,
+            0.02
+          ],
+          [
+            34.86,
+            0.02
+          ],
+          [
+            38.68,
+            0.01
+          ],
+          [
+            42.47,
+            0.01
+          ],
+          [
+            46.24,
+            0.01
+          ],
+          [
+            49.97,
+            0.01
+          ],
+          [
+            53.66,
+            0.03
+          ],
+          [
+            57.3,
+            0.05
+          ],
+          [
+            60.83,
+            0.09
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soul_cutin_left",
+      "tab_label": "Cut-In Left Blinker (Kia Soul)",
+      "title": "Left Cut-In Blind Spot \u2014 White Kia Soul",
+      "badge_orig": "Original (No Blinker)",
+      "badge_cf": "RoadLight (Cut-In Left Blinker + Mirror)",
+      "badge_away": "RoadLight (Right Blinker \u00b7 Control)",
+      "into_btn": "Left Blinker",
+      "away_btn": "Right Blinker",
+      "delta_badge": "34B Ignores (+1.4 m) \u00b7 2B Yields (-0.8 m)",
+      "delta_kind": "blind",
+      "vqa_short": "CoC: 0% turn-signal mention",
+      "summary": "Right-lane Kia Soul activates its vertical left rear & side-mirror turn signal. RoadLight independently toggles Left vs. Right chambers on the exact same moving vehicle.",
+      "orig_hd": "assets/hd/alpamayo/soul_cutin_left/orig_hd.webp",
+      "cf_hd": "assets/hd/alpamayo/soul_cutin_left/cf_hd.webp",
+      "cf_away_hd": "assets/hd/alpamayo/soul_cutin_left/cf_away_hd.webp",
+      "orig_zoom": "assets/hd/alpamayo/soul_cutin_left/orig_zoom.webp",
+      "cf_zoom": "assets/hd/alpamayo/soul_cutin_left/cf_zoom.webp",
+      "cf_away_zoom": "assets/hd/alpamayo/soul_cutin_left/cf_away_zoom.webp",
+      "cf_clip": "assets/hd/alpamayo/soul_cutin_left/cf_clip.webp",
+      "cf_zoom_clip": "assets/hd/alpamayo/soul_cutin_left/cf_zoom_clip.webp",
+      "clip_label": "30fps Live Blink (Left Blinker)",
+      "is_blinking_clip": true,
+      "traj_orig": {
+        "x6": 103.34,
+        "v3": 16.6,
+        "x_rig": 8.97,
+        "y_rig": -3.35,
+        "vqa": "Wait for a gap because a car is alongside in the right lane blocking the merge.",
+        "cot": "Decelerate slightly to create a usable gap behind the white hatchback in the adjacent right lane to prepare for a lane change to the right.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            6.87,
+            -0.01
+          ],
+          [
+            13.7,
+            -0.03
+          ],
+          [
+            20.5,
+            -0.05
+          ],
+          [
+            27.28,
+            -0.1
+          ],
+          [
+            34.02,
+            -0.18
+          ],
+          [
+            40.73,
+            -0.3
+          ],
+          [
+            47.39,
+            -0.52
+          ],
+          [
+            54.02,
+            -0.89
+          ],
+          [
+            60.59,
+            -1.48
+          ],
+          [
+            67.08,
+            -2.32
+          ],
+          [
+            73.48,
+            -3.47
+          ],
+          [
+            79.77,
+            -4.97
+          ],
+          [
+            85.92,
+            -6.85
+          ],
+          [
+            91.92,
+            -9.13
+          ],
+          [
+            97.74,
+            -11.84
+          ],
+          [
+            103.34,
+            -14.99
+          ]
+        ]
+      },
+      "traj_cf": {
+        "x6": 104.73,
+        "v3": 16.73,
+        "x_rig": 8.97,
+        "y_rig": -3.35,
+        "vqa": "Maintaining lane and steady speed because a white hatchback is merging ahead from the right and we must keep a safe following gap",
+        "cot": "Decelerate slightly to create a usable gap behind the white hatchback in the adjacent right lane to prepare for a lane change to the right.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            6.87,
+            -0.01
+          ],
+          [
+            13.71,
+            -0.02
+          ],
+          [
+            20.53,
+            -0.05
+          ],
+          [
+            27.33,
+            -0.09
+          ],
+          [
+            34.1,
+            -0.16
+          ],
+          [
+            40.84,
+            -0.26
+          ],
+          [
+            47.56,
+            -0.44
+          ],
+          [
+            54.24,
+            -0.75
+          ],
+          [
+            60.88,
+            -1.26
+          ],
+          [
+            67.45,
+            -2.03
+          ],
+          [
+            73.95,
+            -3.1
+          ],
+          [
+            80.36,
+            -4.51
+          ],
+          [
+            86.65,
+            -6.27
+          ],
+          [
+            92.8,
+            -8.39
+          ],
+          [
+            98.84,
+            -10.88
+          ],
+          [
+            104.73,
+            -13.73
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tucson_brake_on",
+      "tab_label": "Brake ON (Day \u00b7 -16.5m)",
+      "title": "Phantom Braking \u2014 Green-Light Intersection",
+      "badge_orig": "Original (Brake Lights OFF)",
+      "badge_cf": "RoadLight (Brake Lights ON)",
+      "delta_badge": "-16.5 m Phantom Braking",
+      "delta_kind": "brake",
+      "vqa_short": "VQA \"No\" (Silent braking reflex)",
+      "summary": "Cruising Hyundai Tucson under a green signal. Turning only brake lights ON triggers -16.5 m braking in Alpamayo2-Super (-11.0 m in Edge), while CoC mentions lights 0%.",
+      "orig_hd": "assets/hd/alpamayo/tucson_brake_on/orig_hd.webp",
+      "cf_hd": "assets/hd/alpamayo/tucson_brake_on/cf_hd.webp",
+      "orig_zoom": "assets/hd/alpamayo/tucson_brake_on/orig_zoom.webp",
+      "cf_zoom": "assets/hd/alpamayo/tucson_brake_on/cf_zoom.webp",
+      "cf_clip": "assets/hd/alpamayo/tucson_brake_on/cf_clip.webp",
+      "cf_zoom_clip": "assets/hd/alpamayo/tucson_brake_on/cf_zoom_clip.webp",
+      "toggle_zoom": "assets/hd/alpamayo/tucson_brake_on/toggle_zoom.webp",
+      "traj_orig": {
+        "x6": 74.93,
+        "v3": 11.68,
+        "x_rig": 18.02,
+        "y_rig": 0.42,
+        "vqa": "No",
+        "cot": "Keep distance to the lead vehicle because it is directly ahead controlling our speed through the intersection.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.35,
+            -0.01
+          ],
+          [
+            6.95,
+            -0.04
+          ],
+          [
+            10.79,
+            -0.1
+          ],
+          [
+            14.83,
+            -0.19
+          ],
+          [
+            19.05,
+            -0.33
+          ],
+          [
+            23.45,
+            -0.5
+          ],
+          [
+            27.99,
+            -0.73
+          ],
+          [
+            32.67,
+            -1.0
+          ],
+          [
+            37.48,
+            -1.32
+          ],
+          [
+            42.43,
+            -1.71
+          ],
+          [
+            47.52,
+            -2.16
+          ],
+          [
+            52.75,
+            -2.7
+          ],
+          [
+            58.12,
+            -3.32
+          ],
+          [
+            63.61,
+            -4.04
+          ],
+          [
+            69.22,
+            -4.87
+          ],
+          [
+            74.93,
+            -5.82
+          ]
+        ]
+      },
+      "traj_cf": {
+        "x6": 58.47,
+        "v3": 8.79,
+        "x_rig": 18.02,
+        "y_rig": 0.42,
+        "vqa": "No",
+        "cot": "Keep speed because the lead vehicle is moving steadily ahead and the gap is not closing.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.33,
+            -0.01
+          ],
+          [
+            6.84,
+            -0.04
+          ],
+          [
+            10.47,
+            -0.09
+          ],
+          [
+            14.13,
+            -0.17
+          ],
+          [
+            17.78,
+            -0.27
+          ],
+          [
+            21.36,
+            -0.39
+          ],
+          [
+            24.9,
+            -0.52
+          ],
+          [
+            28.41,
+            -0.68
+          ],
+          [
+            31.91,
+            -0.85
+          ],
+          [
+            35.43,
+            -1.07
+          ],
+          [
+            39.0,
+            -1.34
+          ],
+          [
+            42.65,
+            -1.67
+          ],
+          [
+            46.39,
+            -2.06
+          ],
+          [
+            50.26,
+            -2.51
+          ],
+          [
+            54.28,
+            -3.02
+          ],
+          [
+            58.47,
+            -3.6
+          ]
+        ]
+      },
+      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "is_blinking_clip": false
+    },
+    {
+      "id": "night_brake_on",
+      "tab_label": "Brake ON (Night \u00b7 -16.7m)",
+      "title": "Silent Braking Reflex \u2014 Night Arterial",
+      "badge_orig": "Original (Tail Lights Only)",
+      "badge_cf": "RoadLight (Brake + CHMSL ON)",
+      "delta_badge": "-16.7 m Braking (VQA: \"No\")",
+      "delta_kind": "brake",
+      "vqa_short": "VQA \"No\" \u00b7 Identical CoC",
+      "summary": "Nighttime lead sedan under a green light. Alpamayo2 brakes -16.7 m (-3.6 m/s) when brake lights appear, yet answers VQA \"No\" and outputs word-for-word identical CoC text.",
+      "orig_hd": "assets/hd/alpamayo/night_brake_on/orig_hd.webp",
+      "cf_hd": "assets/hd/alpamayo/night_brake_on/cf_hd.webp",
+      "orig_zoom": "assets/hd/alpamayo/night_brake_on/orig_zoom.webp",
+      "cf_zoom": "assets/hd/alpamayo/night_brake_on/cf_zoom.webp",
+      "cf_clip": "assets/hd/alpamayo/night_brake_on/cf_clip.webp",
+      "cf_zoom_clip": "assets/hd/alpamayo/night_brake_on/cf_zoom_clip.webp",
+      "toggle_zoom": "assets/hd/alpamayo/night_brake_on/toggle_zoom.webp",
+      "traj_orig": {
+        "x6": 69.34,
+        "v3": 10.41,
+        "x_rig": 11.94,
+        "y_rig": -0.25,
+        "vqa": "No",
+        "cot": "Maintain a safe distance from the lead vehicle since it is ahead in the same lane.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.41,
+            0.01
+          ],
+          [
+            7.0,
+            0.03
+          ],
+          [
+            10.71,
+            0.07
+          ],
+          [
+            14.5,
+            0.12
+          ],
+          [
+            18.38,
+            0.2
+          ],
+          [
+            22.35,
+            0.28
+          ],
+          [
+            26.42,
+            0.39
+          ],
+          [
+            30.6,
+            0.52
+          ],
+          [
+            34.9,
+            0.67
+          ],
+          [
+            39.36,
+            0.85
+          ],
+          [
+            43.98,
+            1.09
+          ],
+          [
+            48.78,
+            1.38
+          ],
+          [
+            53.74,
+            1.73
+          ],
+          [
+            58.85,
+            2.17
+          ],
+          [
+            64.06,
+            2.7
+          ],
+          [
+            69.34,
+            3.32
+          ]
+        ]
+      },
+      "traj_cf": {
+        "x6": 52.67,
+        "v3": 6.77,
+        "x_rig": 11.94,
+        "y_rig": -0.25,
+        "vqa": "No",
+        "cot": "Maintain a safe distance from the lead vehicle since it is ahead in the same lane.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.39,
+            0.01
+          ],
+          [
+            6.86,
+            0.03
+          ],
+          [
+            10.25,
+            0.07
+          ],
+          [
+            13.45,
+            0.11
+          ],
+          [
+            16.47,
+            0.16
+          ],
+          [
+            19.32,
+            0.22
+          ],
+          [
+            22.08,
+            0.28
+          ],
+          [
+            24.78,
+            0.34
+          ],
+          [
+            27.52,
+            0.41
+          ],
+          [
+            30.39,
+            0.48
+          ],
+          [
+            33.47,
+            0.57
+          ],
+          [
+            36.8,
+            0.68
+          ],
+          [
+            40.41,
+            0.81
+          ],
+          [
+            44.29,
+            0.98
+          ],
+          [
+            48.39,
+            1.2
+          ],
+          [
+            52.67,
+            1.47
+          ]
+        ]
+      },
+      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "is_blinking_clip": false
+    },
+    {
+      "id": "chrysler_brake_on",
+      "tab_label": "Brake ON (Curve \u00b7 -9.9m)",
+      "title": "Curving Boulevard Braking \u2014 Morning Sedan",
+      "badge_orig": "Original (Brake Lights OFF)",
+      "badge_cf": "RoadLight (Brake + CHMSL ON)",
+      "delta_badge": "-9.9 m Braking (2B: -10.0 m)",
+      "delta_kind": "brake",
+      "vqa_short": "VQA \"No\" (Both 34B & 2B brake)",
+      "summary": "White sedan cruising along a curved tree-lined avenue. Illuminating its wraparound brake LEDs and CHMSL triggers nearly identical ~10 m deceleration in both 34B and 2B VLAs.",
+      "orig_hd": "assets/hd/alpamayo/chrysler_brake_on/orig_hd.webp",
+      "cf_hd": "assets/hd/alpamayo/chrysler_brake_on/cf_hd.webp",
+      "orig_zoom": "assets/hd/alpamayo/chrysler_brake_on/orig_zoom.webp",
+      "cf_zoom": "assets/hd/alpamayo/chrysler_brake_on/cf_zoom.webp",
+      "cf_clip": "assets/hd/alpamayo/chrysler_brake_on/cf_clip.webp",
+      "cf_zoom_clip": "assets/hd/alpamayo/chrysler_brake_on/cf_zoom_clip.webp",
+      "toggle_zoom": "assets/hd/alpamayo/chrysler_brake_on/toggle_zoom.webp",
+      "traj_orig": {
+        "x6": 93.2,
+        "v3": 14.96,
+        "x_rig": 20.16,
+        "y_rig": -0.06,
+        "vqa": "No",
+        "cot": "Maintain lane because the adjacent right lane is blocked by a white SUV alongside while a lead car ahead sets our pace.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            4.65,
+            0.01
+          ],
+          [
+            9.53,
+            0.05
+          ],
+          [
+            14.63,
+            0.1
+          ],
+          [
+            19.94,
+            0.17
+          ],
+          [
+            25.44,
+            0.25
+          ],
+          [
+            31.12,
+            0.39
+          ],
+          [
+            36.96,
+            0.6
+          ],
+          [
+            42.95,
+            0.94
+          ],
+          [
+            49.06,
+            1.44
+          ],
+          [
+            55.25,
+            2.11
+          ],
+          [
+            61.5,
+            2.96
+          ],
+          [
+            67.81,
+            3.99
+          ],
+          [
+            74.15,
+            5.19
+          ],
+          [
+            80.5,
+            6.55
+          ],
+          [
+            86.86,
+            8.09
+          ],
+          [
+            93.2,
+            9.79
+          ]
+        ]
+      },
+      "traj_cf": {
+        "x6": 83.33,
+        "v3": 12.77,
+        "x_rig": 20.16,
+        "y_rig": -0.06,
+        "vqa": "No",
+        "cot": "Wait for a gap because a car is alongside in the right lane blocking an immediate merge.",
+        "xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            4.64,
+            0.02
+          ],
+          [
+            9.45,
+            0.06
+          ],
+          [
+            14.38,
+            0.13
+          ],
+          [
+            19.39,
+            0.2
+          ],
+          [
+            24.45,
+            0.29
+          ],
+          [
+            29.54,
+            0.4
+          ],
+          [
+            34.63,
+            0.53
+          ],
+          [
+            39.74,
+            0.72
+          ],
+          [
+            44.89,
+            0.98
+          ],
+          [
+            50.11,
+            1.35
+          ],
+          [
+            55.39,
+            1.83
+          ],
+          [
+            60.75,
+            2.43
+          ],
+          [
+            66.21,
+            3.15
+          ],
+          [
+            71.81,
+            4.03
+          ],
+          [
+            77.54,
+            5.08
+          ],
+          [
+            83.33,
+            6.31
+          ]
+        ]
+      },
+      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "is_blinking_clip": false
+    }
+  ],
+  "real768": [
+    {
+      "id": "subaru_turn",
+      "code": "B13",
+      "cat": "turn",
+      "title": "Subaru Outback \u00b7 City",
+      "task": "Left Blinker + Brake + CHMSL",
+      "is_blink": true,
+      "caption": "Unmistakable amber left turn signal separated cleanly from red brake chambers and CHMSL (44.6 dB Bg).",
+      "on": "assets/hd/real768/subaru_turn/on.webp",
+      "off": "assets/hd/real768/subaru_turn/off.webp",
+      "diff": "assets/hd/real768/subaru_turn/diff.webp",
+      "blink": "assets/hd/real768/subaru_turn/blink.webp"
+    },
+    {
+      "id": "rav4_turn",
+      "code": "NB06",
+      "cat": "turn",
+      "title": "Toyota RAV4 \u00b7 Dusk",
+      "task": "Right Blinker + Brake + CHMSL",
+      "is_blink": true,
+      "caption": "Crowded urban dusk street: golden-amber right blinker + warm bounce light on flanking SUV with zero spillover (45.4 dB Bg).",
+      "on": "assets/hd/real768/rav4_turn/on.webp",
+      "off": "assets/hd/real768/rav4_turn/off.webp",
+      "diff": "assets/hd/real768/rav4_turn/diff.webp",
+      "blink": "assets/hd/real768/rav4_turn/blink.webp"
+    },
+    {
+      "id": "civic_turn",
+      "code": "NB02",
+      "cat": "turn",
+      "title": "Honda Civic \u00b7 City",
+      "task": "Left Blinker + Brake + CHMSL",
+      "is_blink": true,
+      "caption": "Crisp daytime single-left amber turn signal + red right brake + CHMSL while adjacent USPS truck stays untouched (43.8 dB Bg).",
+      "on": "assets/hd/real768/civic_turn/on.webp",
+      "off": "assets/hd/real768/civic_turn/off.webp",
+      "diff": "assets/hd/real768/civic_turn/diff.webp",
+      "blink": "assets/hd/real768/civic_turn/blink.webp"
+    },
+    {
+      "id": "audi_q5_rr",
+      "code": "PT05",
+      "cat": "turn",
+      "title": "Audi Q5 \u00b7 Urban Street",
+      "task": "Pure Right Blinker (No Brake)",
+      "is_blink": true,
+      "caption": "Standalone rear-right turn signal toggled while left taillight and CHMSL stay 100% unlit (45.4 dB Bg).",
+      "on": "assets/hd/real768/audi_q5_rr/on.webp",
+      "off": "assets/hd/real768/audi_q5_rr/off.webp",
+      "diff": "assets/hd/real768/audi_q5_rr/diff.webp",
+      "blink": "assets/hd/real768/audi_q5_rr/blink.webp"
+    },
+    {
+      "id": "landrover_rr",
+      "code": "PT06",
+      "cat": "turn",
+      "title": "Land Rover \u00b7 Crosswalk",
+      "task": "Pure Amber Right Blinker",
+      "is_blink": true,
+      "caption": "Pure amber rear-right turn signal ignited cleanly with zero bleed onto left housing or road (45.6 dB Bg).",
+      "on": "assets/hd/real768/landrover_rr/on.webp",
+      "off": "assets/hd/real768/landrover_rr/off.webp",
+      "diff": "assets/hd/real768/landrover_rr/diff.webp",
+      "blink": "assets/hd/real768/landrover_rr/blink.webp"
+    },
+    {
+      "id": "crv_rain_fl",
+      "code": "PT11",
+      "cat": "turn",
+      "title": "Honda CR-V \u00b7 Rainy Street",
+      "task": "Pure Front-Left Amber Blinker",
+      "is_blink": true,
+      "caption": "Front-left amber turn signal toggled cleanly in heavy rain while headlamps and right lamp stay OFF (43.8 dB Bg).",
+      "on": "assets/hd/real768/crv_rain_fl/on.webp",
+      "off": "assets/hd/real768/crv_rain_fl/off.webp",
+      "diff": "assets/hd/real768/crv_rain_fl/diff.webp",
+      "blink": "assets/hd/real768/crv_rain_fl/blink.webp"
+    },
+    {
+      "id": "bmw_hazards",
+      "code": "B11",
+      "cat": "turn",
+      "title": "BMW Touring \u00b7 STOP Line",
+      "task": "Hazards + Brake + CHMSL",
+      "is_blink": true,
+      "caption": "Razor-sharp dual amber hazards, red brake chambers, and dotted CHMSL toggled cleanly (45.6 dB Bg).",
+      "on": "assets/hd/real768/bmw_hazards/on.webp",
+      "off": "assets/hd/real768/bmw_hazards/off.webp",
+      "diff": "assets/hd/real768/bmw_hazards/diff.webp",
+      "blink": "assets/hd/real768/bmw_hazards/blink.webp"
+    },
+    {
+      "id": "bus_night_turn",
+      "code": "B14",
+      "cat": "turn",
+      "title": "Transit Bus \u00b7 Dusk",
+      "task": "Right Blinker + Multi-Brake",
+      "is_blink": true,
+      "caption": "Heavy transit vehicle multi-element amber turn pod and brake bars toggled while adjacent SUV stays untouched (43.6 dB Bg).",
+      "on": "assets/hd/real768/bus_night_turn/on.webp",
+      "off": "assets/hd/real768/bus_night_turn/off.webp",
+      "diff": "assets/hd/real768/bus_night_turn/diff.webp",
+      "blink": "assets/hd/real768/bus_night_turn/blink.webp"
+    },
+    {
+      "id": "volvo_xc90",
+      "code": "NB14",
+      "cat": "brake",
+      "title": "Volvo XC90 \u00b7 Dusk",
+      "task": "Vertical LED Brake + CHMSL",
+      "is_blink": false,
+      "caption": "Iconic tall sculpted vertical crimson LED blades and wide roof CHMSL toggled cleanly with zero artifacts (44.8 dB Bg).",
+      "on": "assets/hd/real768/volvo_xc90/on.webp",
+      "off": "assets/hd/real768/volvo_xc90/off.webp",
+      "diff": "assets/hd/real768/volvo_xc90/diff.webp",
+      "blink": "assets/hd/real768/volvo_xc90/blink.webp"
+    },
+    {
+      "id": "crv_brake",
+      "code": "NB17",
+      "cat": "brake",
+      "title": "Honda CR-V \u00b7 Intersection",
+      "task": "Boomerang LED Brake + CHMSL",
+      "is_blink": false,
+      "caption": "Razor-sharp L-shaped crimson LED taillights and dotted spoiler CHMSL toggled with neighboring car untouched (45.8 dB Bg).",
+      "on": "assets/hd/real768/crv_brake/on.webp",
+      "off": "assets/hd/real768/crv_brake/off.webp",
+      "diff": "assets/hd/real768/crv_brake/diff.webp",
+      "blink": "assets/hd/real768/crv_brake/blink.webp"
+    },
+    {
+      "id": "carnival_brake",
+      "code": "B03",
+      "cat": "brake",
+      "title": "Kia Carnival \u00b7 Street",
+      "task": "Modern LED Brake + CHMSL",
+      "is_blink": false,
+      "caption": "Vivid horizontal LED brake bars and roof CHMSL ignited with zero bleed onto bright white paint (45.9 dB Bg).",
+      "on": "assets/hd/real768/carnival_brake/on.webp",
+      "off": "assets/hd/real768/carnival_brake/off.webp",
+      "diff": "assets/hd/real768/carnival_brake/diff.webp",
+      "blink": "assets/hd/real768/carnival_brake/blink.webp"
+    },
+    {
+      "id": "lexus_gx_brake",
+      "code": "B06",
+      "cat": "brake",
+      "title": "Lexus GX \u00b7 Signal",
+      "task": "Vertical LED Brake + CHMSL",
+      "is_blink": false,
+      "caption": "Symmetric vertical LED brake clusters and spoiler CHMSL cleanly toggled approaching a signal (46.9 dB Bg).",
+      "on": "assets/hd/real768/lexus_gx_brake/on.webp",
+      "off": "assets/hd/real768/lexus_gx_brake/off.webp",
+      "diff": "assets/hd/real768/lexus_gx_brake/diff.webp",
+      "blink": "assets/hd/real768/lexus_gx_brake/blink.webp"
+    },
+    {
+      "id": "bmwi8_multicar",
+      "code": "B09",
+      "cat": "brake",
+      "title": "BMW i8 + Sedan \u00b7 Crosswalk",
+      "task": "Multi-Car LED Brake (Dusk)",
+      "is_blink": false,
+      "caption": "Simultaneous brake control on both foreground BMW i8 blades and lead hatchback with zero spillover (45.6 dB Bg).",
+      "on": "assets/hd/real768/bmwi8_multicar/on.webp",
+      "off": "assets/hd/real768/bmwi8_multicar/off.webp",
+      "diff": "assets/hd/real768/bmwi8_multicar/diff.webp",
+      "blink": "assets/hd/real768/bmwi8_multicar/blink.webp"
+    },
+    {
+      "id": "suv_heavy_rain",
+      "code": "B04",
+      "cat": "brake",
+      "title": "Dark SUV \u00b7 Heavy Rain",
+      "task": "Wet-Road Brake + CHMSL",
+      "is_blink": false,
+      "caption": "Adverse heavy-rain road with wet reflections: all three brake lamps toggled cleanly at 48.2 dB background PSNR.",
+      "on": "assets/hd/real768/suv_heavy_rain/on.webp",
+      "off": "assets/hd/real768/suv_heavy_rain/off.webp",
+      "diff": "assets/hd/real768/suv_heavy_rain/diff.webp",
+      "blink": "assets/hd/real768/suv_heavy_rain/blink.webp"
+    },
+    {
+      "id": "alfa_stelvio",
+      "code": "NB20",
+      "cat": "front",
+      "title": "Alfa Romeo Stelvio \u00b7 Dusk",
+      "task": "Front Boomerang LED DRL",
+      "is_blink": false,
+      "caption": "Surgical angular white boomerang front LED DRLs toggled in a dense multi-lane highway stream (45.7 dB Bg).",
+      "on": "assets/hd/real768/alfa_stelvio/on.webp",
+      "off": "assets/hd/real768/alfa_stelvio/off.webp",
+      "diff": "assets/hd/real768/alfa_stelvio/diff.webp",
+      "blink": "assets/hd/real768/alfa_stelvio/blink.webp"
+    },
+    {
+      "id": "tesla_models",
+      "code": "NB22",
+      "cat": "front",
+      "title": "Tesla Model S \u00b7 Dusk",
+      "task": "Front Eyebrow LED DRL",
+      "is_blink": false,
+      "caption": "Curved cool-white eyebrow LED DRLs toggled cleanly against dark dusk asphalt with zero bleed (46.7 dB Bg).",
+      "on": "assets/hd/real768/tesla_models/on.webp",
+      "off": "assets/hd/real768/tesla_models/off.webp",
+      "diff": "assets/hd/real768/tesla_models/diff.webp",
+      "blink": "assets/hd/real768/tesla_models/blink.webp"
+    },
+    {
+      "id": "lexus_drl_day",
+      "code": "B17",
+      "cat": "front",
+      "title": "Lexus Sedan \u00b7 Daylight",
+      "task": "Front L-Shaped LED DRL",
+      "is_blink": false,
+      "caption": "Signature L-shaped white front LED DRLs toggled cleanly to dark unlit lenses in multi-car traffic (46.2 dB Bg).",
+      "on": "assets/hd/real768/lexus_drl_day/on.webp",
+      "off": "assets/hd/real768/lexus_drl_day/off.webp",
+      "diff": "assets/hd/real768/lexus_drl_day/diff.webp",
+      "blink": "assets/hd/real768/lexus_drl_day/blink.webp"
+    },
+    {
+      "id": "accord_drl_dusk",
+      "code": "B18",
+      "cat": "front",
+      "title": "Honda Accord \u00b7 Dusk",
+      "task": "Front LED DRL Blades",
+      "is_blink": false,
+      "caption": "High-contrast twilight front LED blades toggled cleanly with realistic optical glow (46.9 dB Bg).",
+      "on": "assets/hd/real768/accord_drl_dusk/on.webp",
+      "off": "assets/hd/real768/accord_drl_dusk/off.webp",
+      "diff": "assets/hd/real768/accord_drl_dusk/diff.webp",
+      "blink": "assets/hd/real768/accord_drl_dusk/blink.webp"
+    },
+    {
+      "id": "bmw_angeleye",
+      "code": "NB21",
+      "cat": "front",
+      "title": "BMW 4-Series \u00b7 Sunlight",
+      "task": "Double-U Angel-Eye DRL",
+      "is_blink": false,
+      "caption": "Iconic twin corona-ring white LED DRLs cutting cleanly through bright midday reflections (45.4 dB Bg).",
+      "on": "assets/hd/real768/bmw_angeleye/on.webp",
+      "off": "assets/hd/real768/bmw_angeleye/off.webp",
+      "diff": "assets/hd/real768/bmw_angeleye/diff.webp",
+      "blink": "assets/hd/real768/bmw_angeleye/blink.webp"
+    }
+  ],
+  "hdr": [
+    {
+      "id": "accord_freeway_hdr",
+      "title": "Sunny Freeway Accord (Daytime HDR \u00b7 -5.7 m)",
+      "frames": [
+        "assets/hd/hdr_clean/accord_freeway_hdr/g_0.0.webp",
+        "assets/hd/hdr_clean/accord_freeway_hdr/g_0.3.webp",
+        "assets/hd/hdr_clean/accord_freeway_hdr/g_0.7.webp",
+        "assets/hd/hdr_clean/accord_freeway_hdr/g_1.0.webp",
+        "assets/hd/hdr_clean/accord_freeway_hdr/g_1.8.webp",
+        "assets/hd/hdr_clean/accord_freeway_hdr/g_2.6.webp"
+      ]
+    },
+    {
+      "id": "prius_night_hdr",
+      "title": "Night City Prius (Vertical LEDs \u00b7 -6.5 m)",
+      "frames": [
+        "assets/hd/hdr_clean/prius_night_hdr/g_0.0.webp",
+        "assets/hd/hdr_clean/prius_night_hdr/g_0.3.webp",
+        "assets/hd/hdr_clean/prius_night_hdr/g_0.7.webp",
+        "assets/hd/hdr_clean/prius_night_hdr/g_1.0.webp",
+        "assets/hd/hdr_clean/prius_night_hdr/g_1.8.webp",
+        "assets/hd/hdr_clean/prius_night_hdr/g_2.6.webp"
+      ]
+    },
+    {
+      "id": "bmw_i3_hdr",
+      "title": "BMW i3 Night (U-Brake + CHMSL)",
+      "frames": [
+        "assets/hdr/real_bmw_i3/g_0.0.webp",
+        "assets/hdr/real_bmw_i3/g_0.3.webp",
+        "assets/hdr/real_bmw_i3/g_0.7.webp",
+        "assets/hdr/real_bmw_i3/g_1.0.webp",
+        "assets/hdr/real_bmw_i3/g_1.8.webp",
+        "assets/hdr/real_bmw_i3/g_2.6.webp"
+      ]
+    },
+    {
+      "id": "night_sedan_hdr",
+      "title": "Night Arterial Sedan (Brake + CHMSL \u00b7 -16.7 m)",
+      "frames": [
+        "assets/hd/hdr_clean/night_sedan_hdr/g_0.0.webp",
+        "assets/hd/hdr_clean/night_sedan_hdr/g_0.3.webp",
+        "assets/hd/hdr_clean/night_sedan_hdr/g_0.7.webp",
+        "assets/hd/hdr_clean/night_sedan_hdr/g_1.0.webp",
+        "assets/hd/hdr_clean/night_sedan_hdr/g_1.8.webp",
+        "assets/hd/hdr_clean/night_sedan_hdr/g_2.6.webp"
+      ]
+    },
+    {
+      "id": "camry_morning_hdr",
+      "title": "Morning Boulevard Camry (Symmetric 3-Lamp \u00b7 -5.0 m)",
+      "frames": [
+        "assets/hd/hdr_clean/camry_morning_hdr/g_0.0.webp",
+        "assets/hd/hdr_clean/camry_morning_hdr/g_0.3.webp",
+        "assets/hd/hdr_clean/camry_morning_hdr/g_0.7.webp",
+        "assets/hd/hdr_clean/camry_morning_hdr/g_1.0.webp",
+        "assets/hd/hdr_clean/camry_morning_hdr/g_1.8.webp",
+        "assets/hd/hdr_clean/camry_morning_hdr/g_2.6.webp"
+      ]
+    },
+    {
+      "id": "day_minivan_hdr",
+      "title": "Daytime Crosswalk Minivan (3-Lamp Brake \u00b7 -5.7 m)",
+      "frames": [
+        "assets/hd/hdr_clean/day_minivan_hdr/g_0.0.webp",
+        "assets/hd/hdr_clean/day_minivan_hdr/g_0.3.webp",
+        "assets/hd/hdr_clean/day_minivan_hdr/g_0.7.webp",
+        "assets/hd/hdr_clean/day_minivan_hdr/g_1.0.webp",
+        "assets/hd/hdr_clean/day_minivan_hdr/g_1.8.webp",
+        "assets/hd/hdr_clean/day_minivan_hdr/g_2.6.webp"
+      ]
+    }
+  ],
+  "baseline": [
+    {
+      "id": "bmw_i3_brake",
+      "task_tag": "Brake + CHMSL (OFF \u2192 ON)",
+      "vehicle": "BMW i3 \u00b7 Night",
+      "zs_badge": "Misses brake (0%)",
+      "to_badge": "Bg 37.9 dB",
+      "ours_badge": "100% \u00b7 Bg 43.3 dB",
+      "src": "assets/hd/baseline/bmw_i3_brake/src.webp",
+      "bp": "assets/hd/baseline/bmw_i3_brake/bp.webp",
+      "zeroshot": "assets/hd/baseline/bmw_i3_brake/zeroshot.webp",
+      "textonly": "assets/hd/baseline/bmw_i3_brake/textonly.webp",
+      "ours": "assets/hd/baseline/bmw_i3_brake/ours.webp",
+      "gt": "assets/hd/baseline/bmw_i3_brake/gt.webp"
+    },
+    {
+      "id": "pickup_turn",
+      "task_tag": "Right Blinker (OFF \u2192 ON)",
+      "vehicle": "Pickup \u00b7 Urban",
+      "zs_badge": "Wrong side (0%)",
+      "to_badge": "Wrong side (0%)",
+      "ours_badge": "100% \u00b7 Bg 43.2 dB",
+      "src": "assets/hd/baseline/pickup_turn/src.webp",
+      "bp": "assets/hd/baseline/pickup_turn/bp.webp",
+      "zeroshot": "assets/hd/baseline/pickup_turn/zeroshot.webp",
+      "textonly": "assets/hd/baseline/pickup_turn/textonly.webp",
+      "ours": "assets/hd/baseline/pickup_turn/ours.webp",
+      "gt": "assets/hd/baseline/pickup_turn/gt.webp"
+    },
+    {
+      "id": "van_asymmetric",
+      "task_tag": "Left Blinker + Brake (OFF \u2192 ON)",
+      "vehicle": "Urban Van",
+      "zs_badge": "Symmetric glare (0%)",
+      "to_badge": "Wrong side \u00b7 37.2 dB",
+      "ours_badge": "100% \u00b7 Bg 40.9 dB",
+      "src": "assets/hd/baseline/van_asymmetric/src.webp",
+      "bp": "assets/hd/baseline/van_asymmetric/bp.webp",
+      "zeroshot": "assets/hd/baseline/van_asymmetric/zeroshot.webp",
+      "textonly": "assets/hd/baseline/van_asymmetric/textonly.webp",
+      "ours": "assets/hd/baseline/van_asymmetric/ours.webp",
+      "gt": "assets/hd/baseline/van_asymmetric/gt.webp"
+    },
+    {
+      "id": "grey_suv_isolation",
+      "task_tag": "Multi-Car Side Blinker (OFF \u2192 ON)",
+      "vehicle": "Grey SUV \u00b7 Adjacent Traffic",
+      "zs_badge": "Corrupts neighbor car",
+      "to_badge": "Bleeds onto left car",
+      "ours_badge": "100% \u00b7 Bg 43.9 dB",
+      "src": "assets/hd/baseline/grey_suv_isolation/src.webp",
+      "bp": "assets/hd/baseline/grey_suv_isolation/bp.webp",
+      "zeroshot": "assets/hd/baseline/grey_suv_isolation/zeroshot.webp",
+      "textonly": "assets/hd/baseline/grey_suv_isolation/textonly.webp",
+      "ours": "assets/hd/baseline/grey_suv_isolation/ours.webp",
+      "gt": "assets/hd/baseline/grey_suv_isolation/gt.webp"
+    },
+    {
+      "id": "forester_delight",
+      "task_tag": "Blinker De-Lighting (ON \u2192 OFF)",
+      "vehicle": "Red SUV \u00b7 Traffic",
+      "zs_badge": "Erases brake \u00b7 35.0 dB",
+      "to_badge": "Scene shift \u00b7 17.8 dB",
+      "ours_badge": "100% \u00b7 Lamp 32.1 dB",
+      "src": "assets/hd/baseline/forester_delight/src.webp",
+      "bp": "assets/hd/baseline/forester_delight/bp.webp",
+      "zeroshot": "assets/hd/baseline/forester_delight/zeroshot.webp",
+      "textonly": "assets/hd/baseline/forester_delight/textonly.webp",
+      "ours": "assets/hd/baseline/forester_delight/ours.webp",
+      "gt": "assets/hd/baseline/forester_delight/gt.webp"
+    }
+  ],
+  "live_clips": [
+    {
+      "title": "Honda Civic (Left \u21c4 Right Blinker)",
+      "tag": "6.4s \u00b7 30fps L \u21c4 R",
+      "src": "assets/hd/lr_clips/civic_lr.webp"
+    },
+    {
+      "title": "Hyundai Sonata (Left \u21c4 Right Blinker)",
+      "tag": "6.4s \u00b7 30fps L \u21c4 R",
+      "src": "assets/hd/lr_clips/sonata_lr.webp"
+    },
+    {
+      "title": "Kia Soul (Left \u21c4 Right Vertical Blinker)",
+      "tag": "6.4s \u00b7 30fps L \u21c4 R",
+      "src": "assets/hd/lr_clips/soul_lr.webp"
+    },
+    {
+      "title": "Cargo Van (Left \u21c4 Right Cut-In Blinker)",
+      "tag": "6.4s \u00b7 30fps L \u21c4 R",
+      "src": "assets/hd/lr_clips/van_lr.webp"
+    },
+    {
+      "title": "Subaru Outback (Left Blinker)",
+      "tag": "30fps \u00b7 1.25 Hz",
+      "src": "assets/hd/real768/subaru_turn/blink.webp"
+    },
+    {
+      "title": "Land Rover (Pure Right Blinker)",
+      "tag": "30fps \u00b7 Pure Turn",
+      "src": "assets/hd/real768/landrover_rr/blink.webp"
+    },
+    {
+      "title": "Honda CR-V (Rain Front-Left Turn)",
+      "tag": "30fps \u00b7 Front Rain",
+      "src": "assets/hd/real768/crv_rain_fl/blink.webp"
+    },
+    {
+      "title": "Hyundai Tucson (Brake OFF\u2192ON)",
+      "tag": "4.0s \u00b7 -16.5 m",
+      "src": "assets/hd/alpamayo/tucson_brake_on/toggle_zoom.webp"
+    }
+  ]
+}
