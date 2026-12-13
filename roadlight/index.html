@@ -4,6 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RoadLight: Controllable 24-Channel Vehicle Lighting for Counterfactual Evaluation of Autonomous Driving VLAs</title>
+  <meta name="description" content="RoadLight edits only the exterior lights of vehicles in real driving clips, with a 24-channel lighting blueprint, to audit the causal behaviour of autonomous driving VLAs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RoadLight: Controllable 24-Channel Vehicle Lighting for Counterfactual Evaluation of Autonomous Driving VLAs" />
+  <meta property="og:description" content="Flipping only exterior lights in real driving clips exposes causal failures in driving VLAs." />
+  <meta property="og:url" content="https://jungyoon-lee.github.io/roadlight/" />
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" />
@@ -110,8 +115,8 @@
         <h2 class="section-title-header">Independent Left &harr; Right Turn Signals &amp; Live Lighting Clips</h2>
         <div class="live-clips-grid" id="liveClipsGrid"></div>
         <p class="caption">
-          <strong>30&nbsp;fps physical linear-radiance light control (zero cross-side bleed).</strong>
-          Top row: 6.3&nbsp;s same-car <strong>Left &harr; Right</strong> turn-signal cycles (3 blinks per side, including side-mirror repeaters); bottom row: real-road rear, pure standalone, rainy front turn signals, and smooth brake actuation.
+          <strong>Physical linear-radiance light control (zero cross-side bleed).</strong>
+          Top row: 6.3&nbsp;s same-car <strong>Left &harr; Right</strong> turn-signal cycles (3 blinks per side, including side-mirror repeaters); bottom row: real-road rear, pure standalone, rainy front turn signals, and smooth brake actuation. Web previews are frame-subsampled animated WebP.
         </p>
       </div>
     </div>
@@ -260,8 +265,8 @@
               <rect x="801" y="121" width="6" height="8" rx="2" fill="#fbbf24" filter="url(#rlGlowAmber)" />
               <rect x="753" y="131" width="24" height="8" rx="1.5" fill="#cbd5e1" opacity="0.65" />
 
-              <text x="765" y="185" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#15803d">96.8% Flip Accuracy</text>
-              <text x="765" y="201" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#475569">40.9 dB Background PSNR</text>
+              <text x="765" y="185" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#15803d">96.8% Flip Acc · 512px</text>
+              <text x="765" y="201" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#475569">40.9 dB Bg PSNR · 768px</text>
             </g>
 
             <!-- Arrow 4 -> 5 -->
@@ -307,8 +312,8 @@
 
         <div class="abstract-text" style="margin-top:20px;">
           Vehicle exterior lights communicate critical driving intent—braking, lane changes, hazards, and reversing—yet general-purpose generative editors struggle to control them accurately because they lack knowledge of the hidden multi-chamber optics inside unlit lenses.
-          We introduce <strong>RoadLight</strong>, a physics-grounded framework that recovers a 24-channel hierarchical lighting blueprint and synthesizes end-to-end bidirectional illumination edits with continuous HDR intensity control and zero post-hoc pixel compositing (<strong>96.8% flip accuracy</strong>, <strong>40.9&nbsp;dB background PSNR</strong>).
-          Applying RoadLight to 60 unseen <em>PhysicalAI-AV</em> driving clips with vehicle motion strictly locked, we audit five open driving VLAs and VLMs (2B–34B)—revealing <strong>strong bidirectional brake-light causality</strong> (up to &minus;16.7&nbsp;m braking / +13.2&nbsp;m surge), <strong>0.3&times; braking threshold saturation</strong>, a <strong>34B turn-signal blind spot with 2B inverse scaling</strong>, <strong>0% Chain-of-Causation light faithfulness</strong>, and <strong>70–100% VQA motion-shortcut hallucination</strong>.
+          We introduce <strong>RoadLight</strong>, a physics-grounded framework that recovers a 24-channel hierarchical lighting blueprint and synthesizes end-to-end bidirectional illumination edits with continuous HDR intensity control and zero post-hoc pixel compositing (<strong>96.8% flip accuracy</strong> at 512&nbsp;px, <strong>40.9&nbsp;dB background PSNR</strong> at 768&nbsp;px).
+          Applying RoadLight to 60 unseen <em>PhysicalAI-AV</em> driving clips with vehicle motion strictly locked, we audit five open driving VLAs and VLMs (2B–34B)—revealing <strong>strong bidirectional brake-light causality</strong> (up to &minus;16.7&nbsp;m braking / +13.2&nbsp;m surge), <strong>0.3&times; braking threshold saturation</strong>, a <strong>34B turn-signal blind spot with 2B inverse scaling</strong>, <strong>0% Chain-of-Causation light faithfulness</strong>, and <strong>70–100% VQA motion-shortcut hallucination</strong> in three of five models.
         </div>
       </div>
     </div>
@@ -327,7 +332,7 @@
 
         <div class="baseline-col-heads">
           <div id="baseCol0Head">Input</div>
-          <div>Zero-Shot FLUX.3</div>
+          <div>Zero-Shot FLUX 3</div>
           <div>Text-Only LoRA</div>
           <div class="col-ours">RoadLight (Ours)</div>
           <div>Ground Truth</div>
@@ -337,8 +342,8 @@
 
         <p class="caption">
           <strong>Zero post-hoc pixel compositing on held-out real-road vehicles.</strong>
-          Zero-Shot FLUX.3 and Text-Only LoRA miss brake lights, fire on the wrong side, or erase active lamps during de-lighting;
-          <strong>RoadLight</strong> precisely controls individual left/right chambers while preserving background pixels (&gt;40&nbsp;dB PSNR).
+          Zero-Shot FLUX 3 and Text-Only LoRA miss brake lights, fire on the wrong side, or erase active lamps during de-lighting;
+          <strong>RoadLight</strong> precisely controls individual left/right chambers while preserving background pixels (40.9–43.9&nbsp;dB background PSNR in these scenes).
         </p>
       </div>
     </div>
@@ -410,7 +415,7 @@
 
           <div class="telem-list">
             <div style="font-size:0.94rem;color:#333;font-weight:600;">
-              Even <span style="color:#EA3323;">0.3&times; faint red glow</span> triggers 100% braking (&minus;6.95&nbsp;m):
+              At just <span style="color:#EA3323;">0.3&times; (a faint red glow)</span>, all three Alpamayo models brake in 100% of rollouts (Alpamayo2-Super &minus;6.95&nbsp;m). At the selected gain:
             </div>
 
             <div class="telem-item">

@@ -39,7 +39,7 @@ window.ROADLIGHT_DATA = {
         "Bg<br>PSNR", "SSIM<br>(Bg)", "DINOv2<br>ID ↑", "Coarse-Mask<br>Flip"
       ],
       rows: [
-        ["Zero-Shot FLUX.3", "512", "41.9% (9.5 / 74.3)", "20.16 dB", "32.63 dB", "0.9297", "0.9603", "—"],
+        ["Zero-Shot FLUX 3", "512", "41.9% (9.5 / 74.3)", "20.16 dB", "32.63 dB", "0.9297", "0.9603", "—"],
         ["Text-Only LoRA (w/o Blueprint)", "512", "72.9% (60.0 / 85.7)", "22.64 dB", "36.58 dB", "0.9734", "0.9917", "—"],
         ["RoadLight (Ours)", "512", { v: "96.8% (94.3 / 99.3)", cls: "best" }, "24.85 dB", "38.26 dB", "0.9816", "0.9934", { v: "95.4%", cls: "best" }, { highlight: true }],
         ["RoadLight (Ours)", "768", "95.7% (91.4 / 100.0)", { v: "25.81 dB", cls: "best" }, { v: "40.86 dB", cls: "best" }, { v: "0.9861", cls: "best" }, { v: "0.9941", cls: "best" }, "—", { highlight: true }]
@@ -103,7 +103,7 @@ window.ROADLIGHT_DATA = {
         [
           "Total Real-Road",
           "—",
-          { v: "236K tracks · 2.25M", cls: "best" },
+          { v: "234K tracks · 2.25M", cls: "best" },
           { v: "24-Ch + 3-Tier Masks + 4,295+ Pairs", cls: "best" },
           { v: "Zero-Leakage", cls: "best" },
           { highlight: true }

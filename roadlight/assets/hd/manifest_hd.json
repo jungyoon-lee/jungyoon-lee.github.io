@@ -173,7 +173,7 @@
           ]
         ]
       },
-      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "clip_label": "Smooth Toggle (Original \u21c4 RoadLight)",
       "is_blinking_clip": false
     },
     {
@@ -349,7 +349,7 @@
           ]
         ]
       },
-      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "clip_label": "Smooth Toggle (Original \u21c4 RoadLight)",
       "is_blinking_clip": false
     },
     {
@@ -525,7 +525,7 @@
           ]
         ]
       },
-      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "clip_label": "Smooth Toggle (Original \u21c4 RoadLight)",
       "is_blinking_clip": false
     },
     {
@@ -703,7 +703,7 @@
       },
       "cf_away_hd": "assets/hd/alpamayo/suburb_cutin/cf_away_hd.webp",
       "cf_away_zoom": "assets/hd/alpamayo/suburb_cutin/cf_away_zoom.webp",
-      "clip_label": "30fps Live Blink (Right Blinker)",
+      "clip_label": "Live Blink (Right Blinker)",
       "is_blinking_clip": true,
       "into_btn": "Right Blinker",
       "away_btn": "Left Blinker",
@@ -730,7 +730,7 @@
       "cf_away_zoom": "assets/hd/alpamayo/outback_cutin_left/cf_away_zoom.webp",
       "cf_clip": "assets/hd/alpamayo/outback_cutin_left/cf_clip.webp",
       "cf_zoom_clip": "assets/hd/alpamayo/outback_cutin_left/cf_zoom_clip.webp",
-      "clip_label": "30fps Live Blink (Left Blinker)",
+      "clip_label": "Live Blink (Left Blinker)",
       "is_blinking_clip": true,
       "traj_orig": {
         "x6": 59.19,
@@ -910,7 +910,7 @@
       "cf_away_zoom": "assets/hd/alpamayo/soul_cutin_left/cf_away_zoom.webp",
       "cf_clip": "assets/hd/alpamayo/soul_cutin_left/cf_clip.webp",
       "cf_zoom_clip": "assets/hd/alpamayo/soul_cutin_left/cf_zoom_clip.webp",
-      "clip_label": "30fps Live Blink (Left Blinker)",
+      "clip_label": "Live Blink (Left Blinker)",
       "is_blinking_clip": true,
       "traj_orig": {
         "x6": 103.34,
@@ -1242,7 +1242,7 @@
           ]
         ]
       },
-      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "clip_label": "Smooth Toggle (Original \u21c4 RoadLight)",
       "is_blinking_clip": false
     },
     {
@@ -1418,7 +1418,7 @@
           ]
         ]
       },
-      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "clip_label": "Smooth Toggle (Original \u21c4 RoadLight)",
       "is_blinking_clip": false
     },
     {
@@ -1594,7 +1594,7 @@
           ]
         ]
       },
-      "clip_label": "30fps Smooth Toggle (Original \u21c4 RoadLight)",
+      "clip_label": "Smooth Toggle (Original \u21c4 RoadLight)",
       "is_blinking_clip": false
     }
   ],
@@ -1996,37 +1996,37 @@
   "live_clips": [
     {
       "title": "Honda Civic (Left \u21c4 Right Blinker)",
-      "tag": "6.4s \u00b7 30fps L \u21c4 R",
+      "tag": "6.3s \u00b7 L \u21c4 R",
       "src": "assets/hd/lr_clips/civic_lr.webp"
     },
     {
       "title": "Hyundai Sonata (Left \u21c4 Right Blinker)",
-      "tag": "6.4s \u00b7 30fps L \u21c4 R",
+      "tag": "6.3s \u00b7 L \u21c4 R",
       "src": "assets/hd/lr_clips/sonata_lr.webp"
     },
     {
       "title": "Kia Soul (Left \u21c4 Right Vertical Blinker)",
-      "tag": "6.4s \u00b7 30fps L \u21c4 R",
+      "tag": "6.3s \u00b7 L \u21c4 R",
       "src": "assets/hd/lr_clips/soul_lr.webp"
     },
     {
       "title": "Cargo Van (Left \u21c4 Right Cut-In Blinker)",
-      "tag": "6.4s \u00b7 30fps L \u21c4 R",
+      "tag": "6.3s \u00b7 L \u21c4 R",
       "src": "assets/hd/lr_clips/van_lr.webp"
     },
     {
       "title": "Subaru Outback (Left Blinker)",
-      "tag": "30fps \u00b7 1.25 Hz",
+      "tag": "1.25 Hz Blink",
       "src": "assets/hd/real768/subaru_turn/blink.webp"
     },
     {
       "title": "Land Rover (Pure Right Blinker)",
-      "tag": "30fps \u00b7 Pure Turn",
+      "tag": "Pure Turn",
       "src": "assets/hd/real768/landrover_rr/blink.webp"
     },
     {
       "title": "Honda CR-V (Rain Front-Left Turn)",
-      "tag": "30fps \u00b7 Front Rain",
+      "tag": "Front Rain",
       "src": "assets/hd/real768/crv_rain_fl/blink.webp"
     },
     {

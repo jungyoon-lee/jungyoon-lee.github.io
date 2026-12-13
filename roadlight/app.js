@@ -145,7 +145,7 @@
       alpImgBadge.textContent = sc.badge_orig;
     } else if (alpState.mode === "clip") {
       alpMainImg.src = sc.cf_clip + "?v=30fps";
-      alpImgBadge.textContent = sc.clip_label || "30fps Smooth Toggle";
+      alpImgBadge.textContent = sc.clip_label || "Smooth Toggle";
     } else if (alpState.mode === "away" && hasAway) {
       alpMainImg.src = sc.cf_away_hd;
       alpImgBadge.textContent = sc.badge_away || `RoadLight (${awayBtn} · Control)`;
@@ -158,14 +158,14 @@
       alpZoomOrigImg.src = sc.cf_away_zoom;
       alpZoomCfImg.src = alpState.mode === "clip" ? (sc.cf_zoom_clip + "?v=30fps") : sc.cf_zoom;
       alpZoomOrigLbl.textContent = `${awayBtn} (Control)`;
-      alpZoomCfLbl.textContent = alpState.mode === "clip" ? `${intoBtn} (30fps Blink)` : `${intoBtn} (Cut-In)`;
+      alpZoomCfLbl.textContent = alpState.mode === "clip" ? `${intoBtn} (Blink)` : `${intoBtn} (Cut-In)`;
       alpZoomOrigBox.className = "alp-zoom-tile" + (alpState.mode === "away" ? " active-orig" : "");
       alpZoomCfBox.className = "alp-zoom-tile" + (alpState.mode === "cf" || alpState.mode === "clip" ? " active-cf" : "");
     } else {
       alpZoomOrigImg.src = sc.orig_zoom;
       alpZoomCfImg.src = alpState.mode === "clip" ? (sc.cf_zoom_clip + "?v=30fps") : sc.cf_zoom;
       alpZoomOrigLbl.textContent = "Original (Close-Up)";
-      alpZoomCfLbl.textContent = alpState.mode === "clip" ? "RoadLight (30fps Toggle)" : "RoadLight Edit (Close-Up)";
+      alpZoomCfLbl.textContent = alpState.mode === "clip" ? "RoadLight (Toggle)" : "RoadLight Edit (Close-Up)";
       alpZoomOrigBox.className = "alp-zoom-tile" + (alpState.mode === "orig" ? " active-orig" : "");
       alpZoomCfBox.className = "alp-zoom-tile" + (alpState.mode === "cf" || alpState.mode === "clip" ? " active-cf" : "");
     }
@@ -253,7 +253,7 @@
 
       const cols = [
         { src: baseState.col0 === "src" ? row.src : row.bp, alt: baseState.col0 === "src" ? "Input" : "24-Ch Blueprint", note: baseState.col0 === "src" ? "Source" : "24-Ch Blueprint", cls: "" },
-        { src: row.zeroshot, alt: "Zero-Shot FLUX.3", note: row.zs_badge, cls: "fail" },
+        { src: row.zeroshot, alt: "Zero-Shot FLUX 3", note: row.zs_badge, cls: "fail" },
         { src: row.textonly, alt: "Text-Only LoRA", note: row.to_badge, cls: "fail" },
         { src: row.ours, alt: "RoadLight (Ours)", note: row.ours_badge, cls: "ours", isOurs: true },
         { src: row.gt, alt: "Ground Truth", note: "Real Camera GT", cls: "" },
@@ -344,7 +344,7 @@
 
     if (isBlinkMode) {
       realBlinkImg.src = item.blink + "?v=30fps";
-      realRightLbl.textContent = item.is_blink ? `● 30fps Blink (${item.task})` : `● 30fps Smooth Toggle (${item.task})`;
+      realRightLbl.textContent = item.is_blink ? `● Blink (${item.task})` : `● Smooth Toggle (${item.task})`;
     } else {
       // Left = Real Camera Input (Lights ON), Right = RoadLight De-Lit (Lights OFF) or ΔI Pure Light!
       realLeftImg.src = item.on;
